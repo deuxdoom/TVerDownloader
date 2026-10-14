@@ -19,9 +19,11 @@
   <a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="https://img.shields.io/github/v/release/deuxdoom/TVerDownloader?style=flat&logo=github&logoColor=white&label=RELEASE&labelColor=2f353a&color=0ea5e9" alt="RELEASE"></a>
   <a href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><img src="https://img.shields.io/github/downloads/deuxdoom/TVerDownloader/latest/total?style=flat&logo=github&logoColor=white&label=DOWNLOADS@LATEST&labelColor=2f353a" alt="Downloads Latest"></a>
   <a href="https://github.com/deuxdoom/TVerDownloader/releases"><img src="https://img.shields.io/github/downloads/deuxdoom/TVerDownloader/total?style=flat&logo=github&logoColor=white&label=DOWNLOADS&labelColor=2f353a" alt="Downloads Total"></a>
-  <a href="#-라이선스-및-저작권-license--copyright"><img src="https://img.shields.io/badge/LICENSE-All_Rights_Reserved-f43f5e?style=flat&labelColor=2f353a" alt="LICENSE"></a>
-  <br>
   <img src="https://img.shields.io/badge/PLATFORM-WINDOWS%20X64-0078d4?style=flat&logo=windows&logoColor=white&labelColor=2f353a" alt="Platform">
+  <a href="#-라이선스-및-저작권-license--copyright"><img src="https://img.shields.io/badge/LICENSE-All_Rights_Reserved-f43f5e?style=flat&labelColor=2f353a" alt="LICENSE"></a>
+</p>
+
+<p align="center">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/PYTHON-3.10%2B-3776ab?style=flat&logo=python&logoColor=white&labelColor=2f353a" alt="PYTHON"></a>
   <a href="https://pypi.org/project/PyQt6/"><img src="https://img.shields.io/badge/PYQT6-GUI-10b981?style=flat&logo=qt&logoColor=white&labelColor=2f353a" alt="PYQT6"></a>
   <a href="https://github.com/yt-dlp/yt-dlp"><img src="https://img.shields.io/badge/MADE%20WITH-yt--dlp-f97316?style=flat&labelColor=2f353a" alt="Made with yt-dlp"></a>
@@ -44,7 +46,11 @@
   <a href="#-라이선스-및-저작권-license--copyright"><img src="https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4_%EB%B0%8F_%EC%A0%80%EC%9E%91%EA%B6%8C-2f353a?style=for-the-badge" alt="라이선스 및 저작권"></a>
 </p>
 
-## 📌 간단 소개
+<a id="introduction"></a>
+
+<a id="-간단-소개"></a>
+
+## 📌 소개
 
 - **TVer Downloader**는 일본 티버 스트리밍 플랫폼의 동영상을 다운로드하도록 도와주는 GUI 기반의 프로그램입니다.
 - PyQt6 기반의 직관적인 인터페이스와 yt-dlp/FFmpeg 자동 업데이트 등의 기능을 갖추고 있습니다.
@@ -53,6 +59,10 @@
 
 ---
 
+<a id="requirements"></a>
+
+<a id="-시스템-요구-사항"></a>
+
 ## 💻 시스템 요구 사항
 
 - Windows 10 / 11 (x64)
@@ -60,6 +70,10 @@
 - 런타임 에러가 발생할 경우: [Microsoft Visual C++ 재배포 가능 패키지 (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
 ---
+
+<a id="features"></a>
+
+<a id="-주요-기능"></a>
 
 ## ✨ 주요 기능
 
@@ -178,7 +192,11 @@
 
 ---
 
-## 🚀 사용 방법
+<a id="usage"></a>
+
+<a id="-사용-방법"></a>
+
+## 🚀 다운로드 및 실행
 
 [최신 릴리스](https://github.com/deuxdoom/TVerDownloader/releases/latest)에서 배포용 ZIP을 내려받아 압축을 푼 뒤, `TVerDownloader.exe`를 실행하세요. GitHub의 `Code > Download ZIP`은 실행 프로그램이 아닙니다.
 
@@ -202,7 +220,11 @@
 
 ---
 
-## ⚠ 주의 사항
+<a id="cautions"></a>
+
+<a id="-주의-사항"></a>
+
+## ⚠️ 주의 사항
 
 - 본 프로그램은 **개인적인 아카이빙 목적**으로만 사용해야 하며, 상업적 이용이나 무단 재배포 및 소스 코드 변조는 엄격히 금지됩니다.
 - TVer는 일본 내 서비스이므로, **일본 VPN 환경**에서만 정상 동작합니다.
@@ -214,7 +236,11 @@
 
 ---
 
-## 💾 백업할 파일
+<a id="backup"></a>
+
+<a id="-백업할-파일"></a>
+
+## 💾 설정 및 백업
 
 컴퓨터를 포맷하거나 윈도우를 다시 설치하기 전에 **아래 표의 `필수` · `권장` 항목만 복사해 두면** 설정과 즐겨찾기를 그대로 되살릴 수 있습니다. 모든 파일은 `TVerDownloader.exe`가 있는 **같은 폴더** 안에 있습니다 — 설치 경로나 `내 문서` 같은 곳에 흩어져 있지 않습니다.
 
@@ -236,7 +262,11 @@
 
 ---
 
-## 🔧 개발 정보
+<a id="technology"></a>
+
+<a id="-개발-정보"></a>
+
+## 🔧 기술 정보
 
 - **GUI**: PyQt6
 - **다운로드 엔진**: yt-dlp + FFmpeg (자동 최신화 포함)
@@ -247,24 +277,41 @@
 
 ---
 
-## 🤝 기여 및 응원
+<a id="support"></a>
 
-- 버그 제보 및 기능 제안: [Issues](https://github.com/deuxdoom/TVerDownloader/issues)
+<a id="-기여-및-응원"></a>
+
+## 🤝 문의 및 지원
+
+- **버그 제보 및 기능 제안:** [GitHub Issues](https://github.com/deuxdoom/TVerDownloader/issues)
 - 상단의 [NordVPN 링크](https://refer-nordvpn.com/RRXwGuSQXTe) 로 가입시 개발자에게도 도움이 됩니다.
 - 개발자 유튜브: [YouTube 구독](https://www.youtube.com/@LE_SSERAFIM?sub_confirmation=1)
 - Star 별 ⭐️을 눌러주시면 큰 힘이 됩니다.
 
 ---
 
-## 📜 라이선스 및 저작권 (License & Copyright)
+<a id="license"></a>
 
-⚖️ **Copyright © deuxdoom. All Rights Reserved.**
+<a id="-라이선스-및-저작권-license--copyright"></a>
+
+## 📜 라이선스 및 저작권
+
+**Copyright © deuxdoom. All rights reserved.**
+
+| 항목 | 내용 |
+| --- | --- |
+| 배포 형태 | 프리웨어 (개인·비상업적 사용) |
+| 소스 코드 | 비공개 |
 
 본 프로그램(**TVer Downloader**)의 모든 소스 코드, UI 디자인, 로직 및 관련 리소스에 대한 지적 재산권 및 저작권은 원작자(**deuxdoom**)에게 있습니다. 원작자의 동의 없이 소스 코드를 무단으로 도용, 수정하여 재배포하는 사례가 발생함에 따라 아래와 같이 권리 사항을 명시합니다.
 
-- ❌ **무단 수정 및 가공 금지**: 원본 소스 코드를 임의로 수정, 변조하여 새로운 프로그램인 것처럼 위장하거나 배포하는 행위를 엄격히 금지합니다.
-- ❌ **무단 재배포 금지**: 공식 GitHub Repository 릴리즈를 통하지 않은 타 사이트, 블로그, 커뮤니티 등에 2차 배포(실행 파일 및 소스 코드 업로드)하는 것을 금지합니다. (출처 링크 공유만 허용)
-- ❌ **상업적 이용 금지**: 본 프로그램을 어떠한 형태의 영리 목적으로도 사용할 수 없습니다.
-- ✅ **개인적 사용 허용**: 공식 GitHub 릴리스에서 제공하는 프로그램을 개인적인 목적으로 내려받아 사용하는 것은 허용됩니다.
+- **무단 수정 및 가공 금지**: 원본 소스 코드를 임의로 수정, 변조하여 새로운 프로그램인 것처럼 위장하거나 배포하는 행위를 엄격히 금지합니다.
+- **무단 재배포 금지**: GitHub 저장소의 공식 릴리스를 통하지 않은 타 사이트, 블로그, 커뮤니티 등에 2차 배포(실행 파일 및 소스 코드 업로드)하는 것을 금지합니다. (출처 링크 공유만 허용)
+- **상업적 이용 금지**: 본 프로그램을 어떠한 형태의 영리 목적으로도 사용할 수 없습니다.
+- **개인적 사용 허용**: 공식 GitHub 릴리스에서 제공하는 프로그램을 개인적인 목적으로 내려받아 사용하는 것은 허용됩니다.
 
 > ⚠️ **안내:** 본 프로젝트의 소스 코드는 공개하지 않으며, **독점 라이선스(Proprietary License)** 를 채택하고 있습니다. 본 명시 사항을 위반하여 발생하는 모든 법적 문제에 대한 책임은 전적으로 위반자에게 있습니다.
+
+### 제3자 구성 요소
+
+외부 도구·라이브러리·글꼴·아이콘에는 각각의 라이선스가 적용됩니다. 사용하는 구성 요소는 [기술 정보](#technology)에 정리되어 있습니다.
