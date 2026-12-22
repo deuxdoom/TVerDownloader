@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://refer-nordvpn.com/RRXwGuSQXTe"><img src="https://img.shields.io/badge/NORDVPN-73%25%ED%95%A0%EC%9D%B8%203%EA%B0%9C%EC%9B%94%20%EB%AC%B4%EB%A3%8C-0054a6?style=for-the-badge&logo=nordvpn&logoColor=black&labelColor=white" alt="NordVPN 73%할인 + 3개월 무료"></a>
-  <a href="https://toon.at/donate/deuxdoom"><img src="https://img.shields.io/badge/%ED%9B%84%EC%9B%90%ED%95%98%EA%B8%B0-%ED%88%AC%EB%84%A4%EC%9D%B4%EC%85%98-ff69b4?style=for-the-badge&logo=githubsponsors" alt="후원하기"></a>
+  <a href="https://litt.ly/deuxdoom"><img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%97%90%EA%B2%8C%20%EC%BB%A4%ED%94%BC%20%ED%95%9C%20%EC%9E%94-FFDD00?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2IyNDEwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgOWgxMnY1YTUgNSAwIDAgMS01IDVIOWE1IDUgMCAwIDEtNS01WiIgZmlsbD0iIzNiMjQxMCIvPjxwYXRoIGQ9Ik0xNiAxMC41aDEuNWEyLjUgMi41IDAgMCAxIDAgNUgxNiIvPjxwYXRoIGQ9Ik0zIDIyaDE1Ii8%2BPHBhdGggZD0iTTggMi41Yy0uOCAxIC44IDIgMCAzTTEyIDIuNWMtLjggMSAuOCAyIDAgMyIvPjwvZz48L3N2Zz4%3D" alt="개발자에게 커피 한 잔 후원하기"></a>
 </p>
 
 <p align="center">

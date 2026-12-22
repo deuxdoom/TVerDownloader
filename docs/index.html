@@ -77,6 +77,7 @@ try {
     --line-soft: light-dark(#e8edf5, #1a2434);
     --accent: light-dark(#0067d9, #5baaff);
     --accent-soft: light-dark(#e8f2ff, #122c4c);
+    --coffee: light-dark(#94520c, #f2b866);
     --card: linear-gradient(145deg, light-dark(#fff, #111a29), light-dark(#f6f9ff, #0c121e));
     --glass: light-dark(rgb(250 251 254 / .84), rgb(8 12 20 / .84));
     --shadow: 0 32px 90px -24px light-dark(#2b4c7a30, #000b);
@@ -330,6 +331,9 @@ try {
   footer .mark img { width: 25px; height: 25px; }
   footer nav { display: flex; flex-wrap: wrap; gap: 12px 22px; font-size: 11px; }
   footer nav a:hover { color: var(--accent); }
+  footer nav a.coffee { display: inline-flex; align-items: center; gap: 6px; margin-block: -5px; padding: 4px 11px 4px 9px; border: 1px solid color-mix(in oklab, var(--coffee) 32%, var(--line)); border-radius: 999px; color: var(--coffee); background: color-mix(in oklab, var(--coffee) 9%, var(--bg)); font-weight: 600; transition: border-color .2s, background .2s, translate .2s; }
+  footer nav a.coffee .icon { width: 14px; height: 14px; }
+  footer nav a.coffee:hover { color: var(--coffee); border-color: var(--coffee); background: color-mix(in oklab, var(--coffee) 15%, var(--bg)); translate: 0 -1px; }
   .footer-bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-top: 28px; font-size: 10px; color: var(--faint); }
   .fine { max-width: 670px; line-height: 1.8; }
   .copyright { flex: none; white-space: nowrap; }
@@ -531,6 +535,7 @@ try {
   <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18M8 8v13"/></symbol>
   <symbol id="i-zoom" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Zm12 1.5h1.5a2.5 2.5 0 0 1 0 5H16M3 22h15M8 2.5c-.8 1 .8 2 0 3m4-3c-.8 1 .8 2 0 3"/></symbol>
   <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
 </svg>
 
@@ -615,7 +620,7 @@ try {
   <section class="shell download-section" id="download" aria-labelledby="download-title"><div class="final reveal"><p class="eyebrow">Your next episode awaits</p><h2 id="download-title" data-i18n="final.title">보고 싶은 순간을,<br>가장 간단하게.</h2><p data-i18n="final.lead">TVer Downloader와 함께 나만의 라이브러리를 시작하세요.</p><div class="cta"><a class="btn primary" id="download-btn" href="https://github.com/deuxdoom/TVerDownloader/releases/latest" data-download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="final.download">Windows용 내려받기</span></a><a class="btn quiet" href="https://github.com/deuxdoom/TVerDownloader/releases"><span data-i18n="final.notes">릴리스 노트</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="download-meta"><span>Windows 10 · 11 (x64)</span><span data-i18n="final.meta">무료 · 포터블</span></div><img class="final-mark" src="img/logo.png" width="200" height="200" alt="" loading="lazy" decoding="async"></div></section>
 </main>
 
-<footer><div class="shell"><div class="footer-top"><a class="mark" href="#top"><img src="img/logo.png" width="25" height="25" alt=""><span>TVer Downloader</span></a><nav aria-label="관련 링크" data-i18n-attr="aria-label:footer.label"><a href="https://github.com/deuxdoom/TVerDownloader">GitHub</a><a href="https://github.com/deuxdoom/TVerDownloader/blob/main/CHANGELOG.md" data-i18n="footer.changelog">변경 내역</a><a href="https://github.com/deuxdoom/TVerDownloader/issues" data-i18n="footer.issues">버그 제보</a><a href="https://refer-nordvpn.com/RRXwGuSQXTe" rel="noopener" data-i18n="footer.vpn">NordVPN 제휴</a><a href="https://toon.at/donate/deuxdoom" rel="noopener" data-i18n="footer.donate">후원</a></nav></div><div class="footer-bottom"><p class="fine" data-i18n="footer.fine">이 프로그램은 독점 라이선스로 배포되며, 소스 코드는 공개하지 않습니다. 개인적인 사용은 자유롭지만 무단 수정 · 재배포 · 상업적 이용은 허용되지 않습니다. TVer는 주식회사 TVer의 서비스이며 이 프로젝트와 관련이 없습니다. 내려받은 영상은 개인 감상 범위에서만 이용해 주십시오.</p><p class="copyright">© deuxdoom. All Rights Reserved.</p></div></div></footer>
+<footer><div class="shell"><div class="footer-top"><a class="mark" href="#top"><img src="img/logo.png" width="25" height="25" alt=""><span>TVer Downloader</span></a><nav aria-label="관련 링크" data-i18n-attr="aria-label:footer.label"><a href="https://github.com/deuxdoom/TVerDownloader">GitHub</a><a href="https://github.com/deuxdoom/TVerDownloader/blob/main/CHANGELOG.md" data-i18n="footer.changelog">변경 내역</a><a href="https://github.com/deuxdoom/TVerDownloader/issues" data-i18n="footer.issues">버그 제보</a><a href="https://refer-nordvpn.com/RRXwGuSQXTe" rel="noopener" data-i18n="footer.vpn">NordVPN 제휴</a><a class="coffee" href="https://litt.ly/deuxdoom" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg><span data-i18n="footer.donate">개발자에게 커피 한 잔</span></a></nav></div><div class="footer-bottom"><p class="fine" data-i18n="footer.fine">이 프로그램은 독점 라이선스로 배포되며, 소스 코드는 공개하지 않습니다. 개인적인 사용은 자유롭지만 무단 수정 · 재배포 · 상업적 이용은 허용되지 않습니다. TVer는 주식회사 TVer의 서비스이며 이 프로젝트와 관련이 없습니다. 내려받은 영상은 개인 감상 범위에서만 이용해 주십시오.</p><p class="copyright">© deuxdoom. All Rights Reserved.</p></div></div></footer>
 
 <dialog class="image-dialog" id="image-dialog" aria-label="프로그램 화면 확대" data-i18n-attr="aria-label:dialog.label"><div class="dialog-toolbar"><p id="dialog-caption" data-i18n="screens.label">프로그램 화면</p><a id="original-image" href="img/app-light.png" target="_blank" rel="noopener" data-i18n="dialog.original">원본 이미지 열기</a><form method="dialog"><button class="icon-button" aria-label="확대 화면 닫기" data-i18n-attr="aria-label:dialog.close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form></div><img id="dialog-image" src="img/app-light.png" width="1680" height="1080" alt=""></dialog>
 <script>
@@ -739,7 +744,7 @@ const STRINGS = {
     'footer.changelog': '変更履歴',
     'footer.issues': 'バグ報告',
     'footer.vpn': 'NordVPN(提携)',
-    'footer.donate': '支援する',
+    'footer.donate': '開発者にコーヒーを一杯',
     'footer.fine': 'このプログラムは独自ライセンスで配布しており、ソースコードは公開していません。個人での利用は自由ですが、無断での改変・再配布・商用利用は認められません。TVerは株式会社TVerのサービスで、このプロジェクトとは関係ありません。ダウンロードした動画は、個人で視聴する範囲でご利用ください。',
     'dialog.label': 'アプリ画面の拡大表示',
     'dialog.original': '元の画像を開く',
@@ -854,7 +859,7 @@ const STRINGS = {
     'footer.changelog': 'Changelog',
     'footer.issues': 'Report a bug',
     'footer.vpn': 'NordVPN (affiliate)',
-    'footer.donate': 'Support',
+    'footer.donate': 'Buy me a coffee',
     'footer.fine': 'This program is distributed under a proprietary license, and its source code is not public. Personal use is free, but unauthorized modification, redistribution and commercial use are not permitted. TVer is a service of TVer Inc. and is not affiliated with this project. Please use downloaded videos for personal viewing only.',
     'dialog.label': 'Enlarged app screen',
     'dialog.original': 'Open original image',
