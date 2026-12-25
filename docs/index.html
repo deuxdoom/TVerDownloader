@@ -77,6 +77,7 @@ try {
     --line-soft: light-dark(#e8edf5, #1a2434);
     --accent: light-dark(#0067d9, #5baaff);
     --accent-soft: light-dark(#e8f2ff, #122c4c);
+    --discord: light-dark(#414bc4, #adb6ff);
     --coffee: light-dark(#94520c, #f2b866);
     --card: linear-gradient(145deg, light-dark(#fff, #111a29), light-dark(#f6f9ff, #0c121e));
     --glass: light-dark(rgb(250 251 254 / .84), rgb(8 12 20 / .84));
@@ -164,11 +165,15 @@ try {
   .beam.one { left: -7%; }
   .beam.two { right: -5%; transform: skewX(27deg); }
   .hero { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: center; gap: clamp(40px, 5vw, 72px); padding-block: clamp(58px, 7vw, 96px) clamp(56px, 6vw, 80px); }
-  .pill { display: inline-flex; align-items: center; gap: 10px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: var(--glass); font-size: 11px; letter-spacing: .025em; transition: color .2s, border-color .2s, background .2s; }
+  .hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: var(--glass); font-size: 12px; font-weight: 550; letter-spacing: .01em; transition: color .2s, border-color .2s, background .2s; }
   .pill:hover { color: light-dark(#805d00, #f4cf68); border-color: light-dark(#dfb64d, #917638); background: light-dark(#fff7d6, #282214); }
   .pill .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px #368eff7a; transition: background .2s, box-shadow .2s; }
   .pill:hover .dot { background: #f4c542; box-shadow: 0 0 10px #f4c54270; }
-  .pill .icon { width: 13px; height: 13px; margin-left: 2px; }
+  .pill .icon { width: 13px; height: 13px; }
+  .pill.discord { color: var(--discord); background: color-mix(in oklab, var(--discord) 9%, var(--bg)); border-color: color-mix(in oklab, var(--discord) 30%, var(--line)); font-weight: 650; }
+  .pill.discord .icon { width: 17px; height: 17px; }
+  .pill.discord:hover { border-color: var(--discord); background: color-mix(in oklab, var(--discord) 16%, var(--bg)); }
   .hero h1 { margin-top: 24px; font-size: clamp(32px, 3.9vw, 50px); font-weight: 740; line-height: 1.2; letter-spacing: -.055em; }
   .hero h1 .grad { background: linear-gradient(110deg, light-dark(#065bc2, #e1f0ff) 5%, light-dark(#086ed4, #73baff) 50%, light-dark(#1388e6, #4b93f6) 90%); background-clip: text; -webkit-background-clip: text; color: transparent; }
   .lead { max-width: 470px; margin-top: 22px; font-size: clamp(15px, 1.3vw, 17px); color: var(--muted); line-height: 1.8; }
@@ -367,7 +372,7 @@ try {
     .hero { grid-template-columns: minmax(0, 1fr); text-align: center; }
     .hero h1 { font-size: clamp(32px, 5.2vw, 48px); }
     .lead { max-width: 540px; margin-inline: auto; }
-    .facts { justify-content: center; }
+    .hero-links, .facts { justify-content: center; }
     .notice { margin-inline: auto; }
     .overview { width: 100%; max-width: 720px; margin-inline: auto; }
     .overview-points li:nth-child(-n+4) { --side: -14px; }
@@ -420,6 +425,8 @@ try {
     .github-top { display: none; }
     .topbar-inner { gap: 6px; }
     .hero { padding-top: 49px; }
+    .hero-links { gap: 8px; }
+    .pill { gap: 6px; padding-inline: 10px; }
     .hero h1 { font-size: clamp(29px, 7.15vw, 36px); line-height: 1.25; margin-top: 24px; }
     .hero h1 .grad { display: inline-block; max-width: 12em; }
     .lead { font-size: 14px; max-width: 340px; margin-top: 21px; }
@@ -483,6 +490,7 @@ try {
     .mark { font-size: 13px; }
     .mark img { width: 23px; height: 23px; }
     .icon-button { width: 32px; }
+    .pill { padding-inline: 8px; font-size: 11px; }
     .hero h1 { font-size: 28px; }
   }
 }
@@ -537,6 +545,7 @@ try {
   <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
   <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Zm12 1.5h1.5a2.5 2.5 0 0 1 0 5H16M3 22h15M8 2.5c-.8 1 .8 2 0 3m4-3c-.8 1 .8 2 0 3"/></symbol>
   <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol>
 </svg>
 
 <header class="topbar">
@@ -557,7 +566,10 @@ try {
     <div class="hero-atmosphere" aria-hidden="true"><i class="beam one"></i><i class="beam two"></i></div>
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <a class="pill" id="release-pill" href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><span class="dot" aria-hidden="true"></span><span id="release-label" data-i18n="release.browse">최신 릴리스 살펴보기</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+        <div class="hero-links">
+          <a class="pill" id="release-pill" href="https://github.com/deuxdoom/TVerDownloader/releases/latest"><span class="dot" aria-hidden="true"></span><span id="release-label" data-i18n="release.browse">최신 릴리스 살펴보기</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a>
+          <a class="pill discord" href="https://discord.gg/yc6Ft9EcF9" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-discord"/></svg><span data-i18n="hero.discord">Discord 참여</span></a>
+        </div>
         <h1 id="hero-title" data-i18n="hero.title">일본 TVer 영상을<br><span class="grad">받아 두는 가장 쉬운 방법</span></h1>
         <p class="lead" data-i18n="hero.lead">좋아하는 프로그램의 주소만 가져오세요.<br>시리즈 전체 받기부터 자막, 파일 정리까지. <span>한 창이면 충분합니다.</span></p>
         <ul class="facts"><li>Windows 10 · 11 / x64</li><li data-i18n="facts.free">무료</li><li data-i18n="facts.noinstall">설치 없이 실행</li><li id="fact-size" data-i18n="facts.portable">포터블 앱</li></ul>
@@ -653,6 +665,7 @@ const STRINGS = {
     'release.browse': '最新リリースを見る',
     'release.latest': '{tag} · 最新リリース',
     'release.open': 'リリースページを開く',
+    'hero.discord': 'Discordに参加',
     'hero.title': '日本のTVer動画を<br><span class="grad">いちばん手軽に保存</span>',
     'hero.lead': '好きな番組のURLを持ってくるだけ。<br>シリーズまるごとから字幕、ファイル整理まで、<span>ひとつのウィンドウで。</span>',
     'facts.free': '無料',
@@ -768,6 +781,7 @@ const STRINGS = {
     'release.browse': 'See the latest release',
     'release.latest': '{tag} · Latest release',
     'release.open': 'Open the releases page',
+    'hero.discord': 'Join Discord',
     'hero.title': 'Save TVer shows,<br><span class="grad">the easiest way.</span>',
     'hero.lead': 'Just bring the address of a show you love.<br>From whole series to subtitles and tidy file names, <span>one window is all it takes.</span>',
     'facts.free': 'Free',

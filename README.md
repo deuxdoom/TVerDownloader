@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://deuxdoom.github.io/TVerDownloader/"><img src="https://img.shields.io/badge/%EA%B3%B5%EC%8B%9D%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-0078F0?style=for-the-badge&logo=github&logoColor=white&labelColor=2f353a" alt="TVer Downloader 공식 홈페이지 바로가기"></a>
   <a href="https://deuxdoom.github.io/TVerDownloader/download.html"><img src="https://img.shields.io/github/v/release/deuxdoom/TVerDownloader?style=for-the-badge&label=%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C&labelColor=2f353a&color=16a34a" alt="최신 버전 다운로드"></a>
+  <a href="https://discord.gg/yc6Ft9EcF9"><img src="https://img.shields.io/badge/Discord-%EC%B0%B8%EC%97%AC%ED%95%98%EA%B8%B0-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=2f353a" alt="TVer Downloader Discord 커뮤니티 참여"></a>
 </p>
 
 <p align="center">
