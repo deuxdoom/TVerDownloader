@@ -212,9 +212,9 @@
 
 ## 🤝 문의 및 지원
 
-- [Discord 일본 TV 라운지](https://discord.gg/yc6Ft9EcF9)에서 오류를 제보하거나 개선 의견을 남겨 주세요. 프로그램 정보 창의 **Discord** 버튼으로도 참여할 수 있습니다.
+- [Discord 일본 TV 라운지](https://discord.gg/yc6Ft9EcF9)에서 오류를 제보하거나 개선 의견을 남겨 주세요. 상단의 **항상 위** 핀 왼쪽에 있는 **디스코드**를 누르거나 사이드바의 **정보**에서 **Discord**를 누르면 초대 페이지가 열립니다.
 - **버그 제보 및 기능 제안:** [GitHub Issues](https://github.com/deuxdoom/TVerDownloader/issues)
-- 프로그램 정보 창에서 커피잔 그림이 있는 **후원하기** 버튼을 누르면 [개발자에게 커피 한 잔 후원하기](https://litt.ly/deuxdoom) 페이지가 열립니다.
+- 정보 창에서 커피잔 그림이 있는 **후원하기** 버튼을 누르면 [개발자에게 커피 한 잔 후원하기](https://litt.ly/deuxdoom) 페이지가 열립니다.
 - 상단의 [NordVPN 링크](https://refer-nordvpn.com/RRXwGuSQXTe) 로 가입시 개발자에게도 도움이 됩니다.
 - 개발자 유튜브: [YouTube 구독](https://www.youtube.com/@LE_SSERAFIM?sub_confirmation=1)
 - Star 별 ⭐️을 눌러주시면 큰 힘이 됩니다.
@@ -429,7 +429,7 @@ Before reformatting your computer or reinstalling Windows, copy the **required a
 
 ## 🤝 Contact and support
 
-- Report bugs or suggest improvements in the [Japanese TV Lounge on Discord](https://discord.gg/yc6Ft9EcF9). You can also join by clicking **Discord** in the **About** window.
+- Report bugs or suggest improvements in the [Japanese TV Lounge on Discord](https://discord.gg/yc6Ft9EcF9). Click **Discord** to the left of the **Always on top** pin or in the **About** window to open the invite.
 - Submit bug reports and feature requests on [GitHub Issues](https://github.com/deuxdoom/TVerDownloader/issues).
 - Click **Donate** (the coffee cup) in the **About** window to [buy the developer a coffee](https://litt.ly/deuxdoom).
 - Signing up through the [NordVPN referral link](https://refer-nordvpn.com/RRXwGuSQXTe) also supports the developer.
@@ -644,7 +644,7 @@ PCの初期化やWindowsの再インストールの前に、**下の表で「必
 
 ## 🤝 お問い合わせ・サポート
 
-- 不具合の報告や改善のご提案は、[Discord「日本のテレビ番組ラウンジ」](https://discord.gg/yc6Ft9EcF9)にお寄せください。アプリの「情報」画面にある「**Discord**」ボタンからも参加できます。
+- 不具合の報告や改善のご提案は、[Discord「日本のテレビ番組ラウンジ」](https://discord.gg/yc6Ft9EcF9)にお寄せください。画面上部の「**常に最前面**」のピンの左にある「**Discord**」をクリックすると、招待ページが開きます。「情報」画面の「**Discord**」からも参加できます。
 - **不具合の報告や機能のご提案**は、[GitHub Issues](https://github.com/deuxdoom/TVerDownloader/issues)でも受け付けています。
 - 「情報」画面でコーヒーカップのアイコンが付いた「**支援する**」ボタンをクリックすると、[開発者にコーヒーを1杯おごる](https://litt.ly/deuxdoom)ページが開きます。
 - ページ上部の[NordVPNのリンク](https://refer-nordvpn.com/RRXwGuSQXTe)から登録すると、開発者の支援にもつながります。
