@@ -1,6 +1,10 @@
 <h1 align="center"><img src="docs/img/logo.png" width="28" alt="TVer Downloader Logo"> 티버 다운로더 (TVer&nbsp;Downloader)</h1>
 
 <p align="center">
+  <a href="#korean">한국어</a> &nbsp;·&nbsp; <a href="#english">English</a> &nbsp;·&nbsp; <a href="#japanese">日本語</a>
+</p>
+
+<p align="center">
   <a href="docs/img/app-light.png"><img src="docs/img/app-light.png" width="100%" alt="티버 다운로더 메인 화면과 다운로드 진행 상황"></a>
 </p>
 
@@ -9,6 +13,8 @@
   <a href="docs/img/favorite.png"><img src="docs/img/favorite.png" width="32%" alt="즐겨찾기" title="즐겨찾기"></a>
   <a href="docs/img/setting.png"><img src="docs/img/setting.png" width="32%" alt="설정 창" title="설정"></a>
 </p>
+
+<a name="korean"></a>
 
 <p align="center">
   <a href="https://deuxdoom.github.io/TVerDownloader/"><img src="https://img.shields.io/badge/%EA%B3%B5%EC%8B%9D%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-0078F0?style=for-the-badge&logo=github&logoColor=white&labelColor=2f353a" alt="TVer Downloader 공식 홈페이지 바로가기"></a>
@@ -239,3 +245,437 @@
 ### 상표
 
 TVer, YouTube, NVIDIA는 각 소유자의 상표입니다. TVer Downloader는 독립적으로 만든 비공식 프로그램이며, 해당 기업과 제휴하거나 승인을 받지 않았습니다.
+
+<p align="center">
+  <a href="#korean">↑ 한국어 목차로 돌아가기</a>
+</p>
+
+---
+
+<a name="english"></a>
+
+<h2 align="center"><img src="docs/img/logo.png" width="24" alt=""> TVer&nbsp;Downloader</h2>
+
+<p align="center">
+  <a href="#korean">한국어</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="#japanese">日本語</a>
+</p>
+
+<p align="center">
+  <a href="https://deuxdoom.github.io/TVerDownloader/"><img src="https://img.shields.io/badge/Official-Website-0078F0?style=for-the-badge&logo=github&logoColor=white&labelColor=2f353a" alt="Visit the official TVer Downloader website"></a>
+  <a href="https://deuxdoom.github.io/TVerDownloader/download.html"><img src="https://img.shields.io/github/v/release/deuxdoom/TVerDownloader?style=for-the-badge&label=Download&labelColor=2f353a&color=16a34a" alt="Download the latest release"></a>
+  <a href="https://discord.gg/yc6Ft9EcF9"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=2f353a" alt="Join the TVer Downloader Discord server"></a>
+</p>
+
+<p align="center">
+  <a href="https://refer-nordvpn.com/RRXwGuSQXTe"><img src="https://img.shields.io/badge/NordVPN-73%25%20off%20%2B%203%20months%20free-0054a6?style=for-the-badge&logo=nordvpn&logoColor=black&labelColor=white" alt="NordVPN · 73% off and 3 months free"></a>
+  <a href="https://litt.ly/deuxdoom"><img src="https://img.shields.io/badge/Buy%20the%20developer%20a%20coffee-FFDD00?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2IyNDEwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgOWgxMnY1YTUgNSAwIDAgMS01IDVIOWE1IDUgMCAwIDEtNS01WiIgZmlsbD0iIzNiMjQxMCIvPjxwYXRoIGQ9Ik0xNiAxMC41aDEuNWEyLjUgMi41IDAgMCAxIDAgNUgxNiIvPjxwYXRoIGQ9Ik0zIDIyaDE1Ii8%2BPHBhdGggZD0iTTggMi41Yy0uOCAxIC44IDIgMCAzTTEyIDIuNWMtLjggMSAuOCAyIDAgMyIvPjwvZz48L3N2Zz4%3D" alt="Buy the developer a coffee"></a>
+</p>
+
+<p align="center">
+  <strong>Screenshots (Korean)</strong><br>
+  <a href="docs/img/app-light.png">Download</a> &nbsp; <a href="docs/img/history.png">History</a> &nbsp; <a href="docs/img/favorite.png">Favorites</a> &nbsp; <a href="docs/img/setting.png">Settings</a>
+</p>
+
+---
+
+<p align="center">
+  <a href="#en-introduction"><img src="https://img.shields.io/badge/Overview-2f353a?style=for-the-badge" alt="Overview"></a>
+  <a href="#en-requirements"><img src="https://img.shields.io/badge/Requirements-2f353a?style=for-the-badge" alt="System requirements"></a>
+  <a href="#en-features"><img src="https://img.shields.io/badge/Features-2f353a?style=for-the-badge" alt="Key features"></a>
+  <a href="#en-usage"><img src="https://img.shields.io/badge/Get_started-2f353a?style=for-the-badge" alt="Download and run"></a>
+  <a href="#en-cautions"><img src="https://img.shields.io/badge/Notes-2f353a?style=for-the-badge" alt="Important notes"></a><br>
+  <a href="#en-backup"><img src="https://img.shields.io/badge/Backups-2f353a?style=for-the-badge" alt="Settings and backups"></a>
+  <a href="#en-technology"><img src="https://img.shields.io/badge/Technical_details-2f353a?style=for-the-badge" alt="Technical details"></a>
+  <a href="#en-support"><img src="https://img.shields.io/badge/Support-2f353a?style=for-the-badge" alt="Contact and support"></a>
+  <a href="#en-license"><img src="https://img.shields.io/badge/License-2f353a?style=for-the-badge" alt="License and copyright"></a>
+</p>
+
+<a name="en-introduction"></a>
+
+## 📌 Overview
+
+- **TVer Downloader** is a Windows app for downloading videos from TVer, a Japanese streaming service.
+- It has a graphical interface built with PyQt6 and keeps yt-dlp and FFmpeg up to date automatically.
+- **Korean, English and Japanese are supported.** The app initially uses your Windows display language. Change the language in **Settings** to update the interface immediately. The sidebar displays the app name in large type. The `TVer` lettering stays the same size and in the same position while the rest of the name changes with the language.
+- You can also download videos from YouTube.
+
+---
+
+<a name="en-requirements"></a>
+
+## 💻 System requirements
+
+- Windows 10 or 11 (x64)
+- An internet connection and a VPN connected to a server in Japan
+- If you get a runtime error, install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+---
+
+<a name="en-features"></a>
+
+## ✨ Key features
+
+- **Episode selection** Paste a series URL to see when each episode aired and how long it will remain available. Choose the episodes you want.
+- **Favorites** Paste or drop a series URL into the field at the top of **Favorites** and press `Enter`. **Refresh All** skips episodes already queued or downloading. If you’ve downloaded every episode, you’ll just see a notice at the top.
+- **Saved videos by series** Select a show under **Favorite series** in the sidebar to see its videos on the right. Search by episode title or filename and double-click a video to play it.
+- **Monthly TV schedule** See your favorites and shows with at least two downloaded episodes on a calendar. Search by show or channel and select a day to see all broadcast times and sources.
+- **Download history** Use the controls at the top of **History** to search, sort or delete entries. Go to **Download** to enter a new URL or use **Bulk Add**. To download a video again, right-click its history entry. Hover over a long title to read it in full. New entries leave your selection and scroll position intact.
+- **Download management** Download several videos at once, filter by status and check **Task details** for errors before retrying. You can cancel or remove multiple items at once and stop tasks waiting to retry.
+- **Quality and filenames** Choose **Best quality**, **1080p** or **720p** and arrange the parts of each filename. Downloading the same video again keeps the original file. If the name is taken, the app numbers new copies starting with `(2)`. History opens the most recent copy.
+- **Japanese subtitles** When subtitles are available, embed them in the video or save them separately as SRT or VTT files.
+
+---
+
+<a name="en-usage"></a>
+
+## 🚀 Download and run
+
+Download the app ZIP from the [latest release](https://github.com/deuxdoom/TVerDownloader/releases/latest), extract it and run `TVerDownloader.exe`. The archive from GitHub’s `Code > Download ZIP` menu does not include the executable.
+
+1. Open **Settings** and choose a download folder, video quality and filename format.
+2. On the **Download** tab, paste or drop a TVer episode or series URL. With clipboard detection enabled, the app fills in the URL when you copy it.
+3. Click **Download** or press `Enter` in the URL field. When you add multiple URLs, the app skips videos already queued or downloading.
+4. Select an item in the list and click **Details** to check its progress.
+5. Once the download finishes, click **Play** to watch the video or **Open Folder** to find the file.
+
+If you quit with tasks pending, the app tells you how many tasks will stop. Press `Enter` or `Esc` to cancel and keep the app open.
+
+Use the button in the upper left to collapse or expand the sidebar. Even when it’s collapsed, the icons let you switch between **Download**, **History**, **Favorites** and **TV schedule**. Each tab has a distinct color in every theme. The default theme uses **purple for Download, gold for History, coral for Favorites and blue for TV schedule**. Selected items, today’s date and broadcast times use the color of their tab. In a small window, click outside the menu or press `Esc` to dismiss it if it covers the list.
+
+**Favorite series** fills the available space in the sidebar with your most recently downloaded shows first. Series with no download history follow in the order you added them. The **Favorites** tab lists all series in the order you added them.
+
+**Saved videos** checks your download history against your current download folder and any previous folders listed in your history. **Local file** marks videos found only on disk. **History only** marks episodes whose files the app can’t find. If you move a file, click **Rescan download folders** in the upper right. To check TVer for new episodes, refresh the **Favorites** tab.
+
+The **TV schedule** shows times in Japan Standard Time (JST). It uses official Tokyo listings from Nippon TV, TV Asahi, TBS, TV Tokyo and Fuji TV, plus the [Tokyo terrestrial TV archive](https://tokyo.epgdata.jp/) for past broadcasts. Shaded dates have no schedule data. A `+` followed by a number tells you how many more broadcasts are listed for that day. Choose **All saved shows** to include series with just one downloaded episode. If you have no favorites and no series with multiple downloaded episodes, the app selects this option by default.
+
+The app loads listings only when you open the schedule and matches shows on your PC. If a series has no ID, it matches by title, so some broadcasts may be missing and previews or reruns may appear. If listings change, click **Refresh schedule** in the upper right.
+
+Click **Show log** at the bottom of **Download** to expand the log. When a list is empty, the app’s mascot, **Tibinyang**, offers tips on what to do next.
+
+In **Settings → Startup & style**, select a window size, brightness mode or theme to preview it immediately. Click **OK** to save your choices or **Cancel** to restore the previous appearance.
+
+Choose **960**, **1280**, **1600** or **Last size** as the default window size. The app starts at **1280** on a fresh installation. Dragging a window edge automatically selects **Last size**. Even if you quit while the window is maximized, it will reopen at its last unmaximized size.
+
+All six themes support light and dark modes. Choose from Default, Cherry Blossom, Dusk, Matcha, Summer Festival and Tokyo Neon. The four colors on the left of each preview correspond to Download, History, Favorites and TV schedule, from top to bottom. **Use system setting** follows changes to the Windows app mode while TVer Downloader is running.
+
+### Settings
+
+| Tab | Options |
+| --- | --- |
+| General | Download folder, simultaneous downloads, parallel fragments per video, close button (X) behavior, clipboard detection and checks for new episodes in Favorites at startup |
+| Startup & style | Default window size, brightness (Use system setting, Light or Dark) and theme |
+| Shortcuts | Assign key combinations, check for conflicts and restore defaults |
+| Filename | Select filename parts, drag to reorder them and preview an example |
+| Quality | Download quality, preferred codec (Keep original, AVC or HEVC) and encoder (CPU or NVIDIA) |
+| Subtitles | Download subtitles, embed them or save them separately, and choose a format |
+| Advanced | Exclude episodes by keyword (up to 10, with any extra keywords left in the field), embed thumbnails and manage SSL certificate verification |
+| Cache | Check thumbnail cache size when you open the tab and clear the cache |
+
+---
+
+<a name="en-cautions"></a>
+
+## ⚠️ Important notes
+
+- Use the app only for **personal archiving**. Commercial use, unauthorized redistribution and tampering with the source code are strictly prohibited.
+- TVer is available only in Japan. Connect your **VPN to a server in Japan** to use it. If you switch countries while the tools are updating, the app displays the new location once setup finishes.
+- Respect the **copyright and terms of use** for any content you download.
+- **Windows may warn that it protected your PC or that the file is unsigned.** Download the app from the [official GitHub releases](https://github.com/deuxdoom/TVerDownloader/releases).
+- **Use the in-app updater for safer updates.** You can keep using the **About** window while it checks for updates. When a new version is available, click `Update now` to install it and keep your settings, history and favorites. For manual updates, **replace both** the `TVerDownloader.exe` file **and** the `_internal` folder.
+- If a network issue prevents a download, enabling `Skip SSL certificate verification` in **Settings → Advanced** may help. For security reasons, use this option only when necessary.
+
+---
+
+<a name="en-backup"></a>
+
+## 💾 Settings and backups
+
+Before reformatting your computer or reinstalling Windows, copy the **required and recommended** items below to keep your settings and favorites. You’ll find them all in the **same folder as `TVerDownloader.exe`**.
+
+| File or folder | Contents | Back up? |
+| --- | --- | --- |
+| `downloader_config.json` | All settings and keyboard shortcuts | **Required** |
+| `favorites.json` | Saved series | **Required** |
+| `ignored_episodes.json` | Episodes you chose to skip | Recommended |
+| `urlhistory.json` | Download history and file paths | Recommended |
+| `queue.json` | Unfinished downloads | Recommended |
+| `lang/` | Custom translations | Required if you created it |
+| `historybak/` · `favoritbak/` | Automatic backups of history and favorites (latest 30 each) | No |
+| `bin/` | yt-dlp.exe, ffmpeg.exe and ffprobe.exe | No, reinstalled automatically |
+| `schedule_cache/` | Cached public TV listings | No |
+| `thumbnails/` | Cached thumbnails | No |
+| `update-workspace/` | Backup of the previous version | Keep if the app reports a failed recovery |
+
+**To restore your data**, extract the app on the new PC, copy the backed-up files into the folder containing `TVerDownloader.exe`, replace any matching files and launch the app. You can leave out `bin/` because the app downloads yt-dlp and FFmpeg on first launch. The app uses the translations in `_internal/lang` and does not create a separate `lang/` folder. **Copy `lang/` only if you created it next to the executable for custom translations.**
+
+> **Start with Windows** is the only setting stored in the Windows registry. To enable it again on the new PC, right-click the app’s system tray icon and select **Start with Windows**.
+
+---
+
+<a name="en-technology"></a>
+
+## 🔧 Technical details
+
+- **Interface** PyQt6
+- **Download tools** yt-dlp and FFmpeg, with automatic updates
+- **Storage** JSON files for settings, history, favorites and the queue. Keyboard shortcuts are saved in `downloader_config.json`.
+- **Fonts** Pretendard JP Variable for Korean, Japanese and English text, and JetBrains Mono for numbers
+- **Icons** [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) (MIT), embedded as SVG in the code so no external icon files are needed
+- **Crash reports** The app logs unexpected errors in `TVerDownloader_crash.log`.
+
+---
+
+<a name="en-support"></a>
+
+## 🤝 Contact and support
+
+- Report bugs or suggest improvements in the [Japanese TV Lounge on Discord](https://discord.gg/yc6Ft9EcF9). You can also join by clicking **Discord** in the **About** window.
+- Submit bug reports and feature requests on [GitHub Issues](https://github.com/deuxdoom/TVerDownloader/issues).
+- Click **Donate** (the coffee cup) in the **About** window to [buy the developer a coffee](https://litt.ly/deuxdoom).
+- Signing up through the [NordVPN referral link](https://refer-nordvpn.com/RRXwGuSQXTe) also supports the developer.
+- [Subscribe to the developer’s YouTube channel](https://www.youtube.com/@LE_SSERAFIM?sub_confirmation=1).
+- If you find the app useful, give the project a ⭐ on GitHub.
+
+---
+
+<a name="en-license"></a>
+
+## 📜 License and copyright
+
+**Copyright © 2025–2026 deuxdoom. All rights reserved.**
+
+| Item | Details |
+| --- | --- |
+| Distribution | Freeware for personal, noncommercial use |
+| Source code | Private |
+
+- **Permitted uses** You may use the app from the official GitHub releases free of charge for personal, noncommercial purposes. You may freely share links to the official releases.
+- **Restrictions** Without the author’s prior permission, you may not distribute modified versions of the app, repost the executable or source code on any website, blog or community outside the official releases, or use the app commercially.
+- **Full terms** The terms in this section apply without a separate LICENSE file. Anyone who violates these terms bears legal responsibility for the consequences.
+
+### Third-party components
+
+Third-party components distributed with the app remain subject to their respective licenses. The terms above do not limit any rights those licenses grant. See [Technical details](#en-technology) for the components used.
+
+### Trademarks
+
+TVer, YouTube and NVIDIA are trademarks of their respective owners. TVer Downloader is an independent, unofficial app. It has no affiliation with or endorsement from these companies.
+
+<p align="center">
+  <a href="#english">↑ Back to English contents</a>
+</p>
+
+---
+
+<a name="japanese"></a>
+
+<h2 align="center"><img src="docs/img/logo.png" width="24" alt=""> TVer ダウンローダー</h2>
+
+<p align="center">
+  <a href="#korean">한국어</a> &nbsp;·&nbsp; <a href="#english">English</a> &nbsp;·&nbsp; <strong>日本語</strong>
+</p>
+
+<p align="center">
+  <a href="https://deuxdoom.github.io/TVerDownloader/"><img src="https://img.shields.io/badge/%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88-%E9%96%8B%E3%81%8F-0078F0?style=for-the-badge&logo=github&logoColor=white&labelColor=2f353a" alt="TVer ダウンローダー公式サイトを開く"></a>
+  <a href="https://deuxdoom.github.io/TVerDownloader/download.html"><img src="https://img.shields.io/github/v/release/deuxdoom/TVerDownloader?style=for-the-badge&label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&labelColor=2f353a&color=16a34a" alt="最新版をダウンロード"></a>
+  <a href="https://discord.gg/yc6Ft9EcF9"><img src="https://img.shields.io/badge/Discord-%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=2f353a" alt="TVer ダウンローダーのDiscordに参加"></a>
+</p>
+
+<p align="center">
+  <a href="https://refer-nordvpn.com/RRXwGuSQXTe"><img src="https://img.shields.io/badge/NordVPN-73%25%E5%89%B2%E5%BC%95%EF%BC%8B3%E3%81%8B%E6%9C%88%E7%84%A1%E6%96%99-0054a6?style=for-the-badge&logo=nordvpn&logoColor=black&labelColor=white" alt="NordVPN 73%割引＋3か月無料"></a>
+  <a href="https://litt.ly/deuxdoom"><img src="https://img.shields.io/badge/%E9%96%8B%E7%99%BA%E8%80%85%E3%81%AB%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%92%E3%81%8A%E3%81%94%E3%82%8B-FFDD00?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2IyNDEwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTQgOWgxMnY1YTUgNSAwIDAgMS01IDVIOWE1IDUgMCAwIDEtNS01WiIgZmlsbD0iIzNiMjQxMCIvPjxwYXRoIGQ9Ik0xNiAxMC41aDEuNWEyLjUgMi41IDAgMCAxIDAgNUgxNiIvPjxwYXRoIGQ9Ik0zIDIyaDE1Ii8%2BPHBhdGggZD0iTTggMi41Yy0uOCAxIC44IDIgMCAzTTEyIDIuNWMtLjggMSAuOCAyIDAgMyIvPjwvZz48L3N2Zz4%3D" alt="開発者にコーヒーをおごる"></a>
+</p>
+
+<p align="center">
+  <strong>アプリ画面（韓国語）</strong><br>
+  <a href="docs/img/app-light.png">ダウンロード</a> &nbsp; <a href="docs/img/history.png">履歴</a> &nbsp; <a href="docs/img/favorite.png">お気に入り</a> &nbsp; <a href="docs/img/setting.png">設定</a>
+</p>
+
+---
+
+<p align="center">
+  <a href="#ja-introduction"><img src="https://img.shields.io/badge/%E6%A6%82%E8%A6%81-2f353a?style=for-the-badge" alt="概要"></a>
+  <a href="#ja-requirements"><img src="https://img.shields.io/badge/%E5%8B%95%E4%BD%9C%E7%92%B0%E5%A2%83-2f353a?style=for-the-badge" alt="動作環境"></a>
+  <a href="#ja-features"><img src="https://img.shields.io/badge/%E4%B8%BB%E3%81%AA%E6%A9%9F%E8%83%BD-2f353a?style=for-the-badge" alt="主な機能"></a>
+  <a href="#ja-usage"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%A8%E8%B5%B7%E5%8B%95-2f353a?style=for-the-badge" alt="ダウンロードと起動"></a>
+  <a href="#ja-cautions"><img src="https://img.shields.io/badge/%E3%81%94%E5%88%A9%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F-2f353a?style=for-the-badge" alt="ご利用上の注意"></a><br>
+  <a href="#ja-backup"><img src="https://img.shields.io/badge/%E8%A8%AD%E5%AE%9A%E3%81%A8%E3%83%90%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97-2f353a?style=for-the-badge" alt="設定とバックアップ"></a>
+  <a href="#ja-technology"><img src="https://img.shields.io/badge/%E6%8A%80%E8%A1%93%E6%83%85%E5%A0%B1-2f353a?style=for-the-badge" alt="技術情報"></a>
+  <a href="#ja-support"><img src="https://img.shields.io/badge/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%83%BB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88-2f353a?style=for-the-badge" alt="お問い合わせ・サポート"></a>
+  <a href="#ja-license"><img src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%A8%E8%91%97%E4%BD%9C%E6%A8%A9-2f353a?style=for-the-badge" alt="ライセンスと著作権"></a>
+</p>
+
+<a name="ja-introduction"></a>
+
+## 📌 概要
+
+- **TVer Downloader** は、日本の動画配信サービス「TVer」の動画をダウンロードできるWindowsアプリです。
+- PyQt6を使った直感的な操作画面を備え、yt-dlpとFFmpegを自動で更新します。
+- **韓国語・英語・日本語に対応しています。** 初回起動時はWindowsの表示言語に従います。設定で言語を変更すると、すぐに画面に反映されます。サイドバーにはアプリ名を大きく表示し、`TVer` の位置とサイズはそのままに、後ろの部分だけを選択した言語に切り替えます。
+- 主にTVer向けのアプリですが、YouTubeの動画もダウンロードできます。
+
+---
+
+<a name="ja-requirements"></a>
+
+## 💻 動作環境
+
+- Windows 10 / 11（x64）
+- インターネット接続と、日本のサーバーに接続できるVPN
+- ランタイムエラーが発生した場合は、[Microsoft Visual C++ 再頒布可能パッケージ（x64）](https://aka.ms/vs/17/release/vc_redist.x64.exe)をインストールしてください。
+
+---
+
+<a name="ja-features"></a>
+
+## ✨ 主な機能
+
+- **エピソードの選択** シリーズのURLを入力すると、放送日や配信終了までの残り時間を確認しながら、保存したい回だけを選べます。
+- **お気に入り** 上部の入力欄にシリーズのURLを貼り付けるか、ドラッグ＆ドロップして、**Enter** キーを押します。「**すべて更新**」では待機中やダウンロード中の回をスキップします。全話をダウンロード済みの場合は、画面上部にお知らせだけが表示されます。
+- **シリーズ別の動画一覧** サイドバーの「**お気に入りシリーズ**」で番組を選ぶと、保存した動画が右側に並びます。各話のタイトルやファイル名で検索でき、ダブルクリックで再生できます。
+- **月間番組表** お気に入りに登録した番組と、2話以上ダウンロードした番組の放送予定をカレンダーで確認できます。番組名や放送局名で検索し、日付を選ぶと、その日のすべての放送時刻と出典が表示されます。
+- **ダウンロード履歴** 画面上部で履歴を検索、並べ替え、削除できます。新しいURLの入力や一括追加は「**ダウンロード**」タブで行います。履歴を右クリックすると再ダウンロードできます。長いタイトルはマウスを合わせると全文が表示されます。新しい履歴が加わっても、選択状態とスクロール位置は変わりません。
+- **ダウンロードの管理** 複数の動画を同時にダウンロードできます。状態別に一覧を絞り込み、「**タスクの詳細**」でエラーを確認して再試行できます。複数の項目をまとめて中止または削除できます。再試行を待っているタスクも中止できます。
+- **画質とファイル名** 最高画質・1080p・720pから画質を選び、ファイル名に含める項目と並び順を指定できます。同じ動画を再ダウンロードしても元のファイルは残ります。名前が重複すると、新しいファイルに `(2)` から順に番号が付きます。履歴からは最後にダウンロードしたファイルが開きます。
+- **日本語字幕** 字幕が提供されている場合、動画に埋め込むか、SRTまたはVTT形式の別ファイルとして保存できます。
+
+---
+
+<a name="ja-usage"></a>
+
+## 🚀 ダウンロードと起動
+
+[最新リリース](https://github.com/deuxdoom/TVerDownloader/releases/latest)から配布用のZIPファイルをダウンロードし、展開して `TVerDownloader.exe` を実行してください。GitHubの `Code > Download ZIP` で取得できるファイルには、実行プログラムが含まれていません。
+
+1. 「**設定**」で保存先のフォルダを選び、画質とファイル名の形式を設定します。
+2. 「**ダウンロード**」タブにTVerのエピソードまたはシリーズのURLを貼り付けるか、ドラッグ＆ドロップします。クリップボードの自動認識を有効にすると、コピーしたURLがダウンロード欄に自動で入ります。
+3. 「**ダウンロード**」をクリックするか、入力欄で `Enter` キーを押します。複数のURLを追加した場合、すでに待機中やダウンロード中の動画はスキップされます。
+4. 一覧で項目を選び、「**詳細**」をクリックすると、「**タスクの詳細**」で進行状況を確認できます。
+5. ダウンロードが完了したら、「**再生**」ですぐに視聴できます。「**フォルダを開く**」で保存先も確認できます。
+
+未完了のタスクがある状態でアプリを終了しようとすると、中断されるタスクの件数が表示されます。このとき `Enter` または `Esc` キーを押すと、終了を取り消せます。
+
+左上のボタンでサイドバーを折りたたんだり、開いたりできます。折りたたんだ状態でも、アイコンからダウンロード・履歴・お気に入り・番組表を切り替えられます。どのテーマでも4つのタブは色分けされています。標準テーマでは、**ダウンロードは紫、履歴は金色、お気に入りはコーラル、番組表は青**です。一覧で選択した項目や番組表の今日の日付、放送時刻は、それぞれのタブの色で強調されます。小さなウィンドウでメニューが一覧に重なったときは、メニューの外をクリックするか、`Esc` キーで閉じてください。
+
+「**お気に入りシリーズ**」には、最近ダウンロードした番組から順に、サイドバーに収まる件数だけ表示されます。ダウンロード履歴のないシリーズはその下に登録順で並びます。「お気に入り」タブでは登録したシリーズをすべて登録順で確認できます。
+
+「**保存した動画**」では、ダウンロード履歴と、現在の保存先および履歴に残っている以前の保存先を照合します。履歴にない動画には「**フォルダー内**」、ファイルが見つからない回には「**履歴のみ**」と表示されます。ファイルを移動した場合は、右上の「**保存先を再確認**」をクリックしてください。TVerの新着エピソードを確認するには、「**お気に入り**」タブで「**すべて更新**」をクリックします。
+
+「**番組表**」の時刻は日本時間です。東京の地上波5局（日テレ・テレビ朝日・TBS・テレ東・フジテレビ）の公式番組表を読み込み、過去の放送分は[東京の地上波放送記録](https://tokyo.epgdata.jp/)で補います。網掛けの日は番組表のデータがありません。`+数字` は、その日の枠に収まらなかった放送の件数です。「**履歴とお気に入り**」を選ぶと、1話だけダウンロードしたシリーズも表示されます。お気に入りや2話以上ダウンロードしたシリーズがない場合は、最初からすべて表示されます。
+
+番組表は開いたときだけ読み込み、番組の照合はお使いのPC上で行います。シリーズIDがない場合は番組名で照合するため、一部の放送が抜けたり、予告や再放送が含まれたりすることがあります。放送予定が変わった場合は、右上の「**番組表を更新**」をクリックしてください。
+
+ダウンロード画面の下にある「**ログを表示**」をクリックすると、ログが開きます。一覧が空のときは、マスコットの**ティビニャン**が各画面の使い方を案内します。
+
+「**設定 → 起動と外観**」でウィンドウサイズ、明るさ、テーマを選ぶと、その場でプレビューできます。「**OK**」で設定を保存し、「**キャンセル**」で元の表示に戻せます。
+
+起動時のウィンドウサイズは **960・1280・1600・前回のサイズ** から選べます。初回起動時は **1280** です。ウィンドウの端をドラッグしてサイズを変えると、自動的に「**前回のサイズ**」に切り替わります。最大化したまま終了しても、次回は最後に調整した通常のウィンドウサイズで開きます。
+
+標準・桜・黄昏・抹茶・夏祭り・東京ネオンの各テーマは、ライトとダークの両方に対応しています。テーマのプレビュー左側に並ぶ4色は、上から順にダウンロード・履歴・お気に入り・番組表の色です。「**システムに従う**」を選ぶと、アプリの起動中でもWindowsのアプリモードに合わせて明るさが切り替わります。
+
+### 設定項目
+
+| 項目 | 内容 |
+| --- | --- |
+| 一般 | 保存先、最大同時ダウンロード数、同時に取得するフラグメント数、閉じるボタン（X）の動作、クリップボードの自動認識、起動時のお気に入りの新着確認 |
+| 起動と外観 | 起動時のウィンドウサイズ、明るさ（システムに従う・ライト・ダーク）、テーマ |
+| ショートカット | 操作ごとのキーの割り当て、重複の確認、既定値へのリセット |
+| ファイル名 | 構成要素の選択、ドラッグ＆ドロップでの並べ替え、ファイル名のプレビュー |
+| 画質 | ダウンロード画質、優先コーデック（元のまま・AVC・HEVC）、エンコード方式（CPU・NVIDIA） |
+| 字幕 | 字幕ダウンロードの有無、動画への埋め込みまたは別ファイルでの保存、字幕形式 |
+| 詳細 | シリーズの除外キーワード（最大10件、超過分は入力欄に残ります）、サムネイルの埋め込み、SSL証明書の検証 |
+| キャッシュ | タブを開いたときのサムネイルキャッシュの容量確認と削除 |
+
+---
+
+<a name="ja-cautions"></a>
+
+## ⚠️ ご利用上の注意
+
+- 本アプリは**個人でのアーカイブ目的**に限りご利用ください。商用利用、無断での再配布、ソースコードの改変を固く禁じます。
+- TVerは日本国内向けのサービスです。正常に利用するには、**VPNで日本のサーバーに接続**してください。ツールの更新中に接続先の国が変わった場合は、準備が完了すると案内に反映されます。
+- ダウンロードしたコンテンツの**著作権と利用規約**を必ず守ってください。
+- **Windowsで「WindowsによってPCが保護されました」と表示されたり、ファイルが署名されていないという警告が出たりすることがあります。** 配布ファイルは[GitHubの公式リリース](https://github.com/deuxdoom/TVerDownloader/releases)からダウンロードしてください。
+- **更新はアプリ内から行うと安全です。** 「情報」画面で更新を確認している間も、ウィンドウを操作できます。新しいバージョンの案内が表示されたら、`今すぐ更新` をクリックすると自動で更新されます。設定、履歴、お気に入りはそのまま残ります。**手動で上書きする場合は、必ず `TVerDownloader.exe` ファイルと `_internal` フォルダを一緒に入れ替えてください。**
+- ネットワーク環境が原因でダウンロードに失敗する場合は、「**設定 → 詳細**」の `SSL証明書の検証をスキップ` を有効にすると解決することがあります。セキュリティ上、必要な場合に限ってお使いください。
+
+---
+
+<a name="ja-backup"></a>
+
+## 💾 設定とバックアップ
+
+PCの初期化やWindowsの再インストールの前に、**下の表で「必須」「推奨」とした項目をコピーしておく**と、設定やお気に入りをそのまま復元できます。必要なファイルはすべて `TVerDownloader.exe` と**同じフォルダ**にまとまっているので、インストール先や「ドキュメント」などを個別に探す必要はありません。
+
+| ファイル・フォルダ | 内容 | バックアップ |
+| --- | --- | --- |
+| `downloader_config.json` | すべての設定とショートカット | **必須** |
+| `favorites.json` | 登録したシリーズ | **必須** |
+| `ignored_episodes.json` | シリーズごとに除外したエピソード | 推奨 |
+| `urlhistory.json` | ダウンロード履歴とファイルのパス | 推奨 |
+| `queue.json` | ダウンロードが完了していないタスクのキュー | 推奨 |
+| `lang/` | 自分で編集した翻訳ファイル | 作成した場合は必須 |
+| `historybak/`・`favoritbak/` | 履歴とお気に入りの自動バックアップ（それぞれ最新の30件） | 不要 |
+| `bin/` | yt-dlp.exe、ffmpeg.exe、ffprobe.exe | 不要（自動で再インストール） |
+| `schedule_cache/` | 公開番組表のキャッシュ | 不要 |
+| `thumbnails/` | サムネイルのキャッシュ | 不要 |
+| `update-workspace/` | 更新前のバージョンのバックアップ | 復元に失敗したという案内が出た場合は保管 |
+
+**復元するには**、新しいPCでアプリのZIPファイルを展開し、バックアップしたファイルを `TVerDownloader.exe` と同じフォルダに上書きコピーしてから起動してください。yt-dlpとFFmpegは初回起動時に自動でダウンロードされるため、`bin/` を移す必要はありません。翻訳ファイルは `_internal/lang` に含まれており、アプリが `lang/` を自動で作成することはありません。**自分で翻訳を編集し、実行ファイルと同じ場所に `lang` フォルダを作成した場合のみ**、そのフォルダも一緒に移してください。
+
+> **`Windows起動時に実行` の設定だけはファイルのコピーでは引き継げません。** レジストリに保存されるため、新しいPCではトレイアイコンを右クリックし、もう一度有効にしてください。
+
+---
+
+<a name="ja-technology"></a>
+
+## 🔧 技術情報
+
+- **GUI** PyQt6
+- **ダウンロードエンジン** yt-dlp + FFmpeg（最新版への自動更新に対応）
+- **設定の保存** 設定、履歴、お気に入り、キューはJSON形式で保存します。ショートカットのキーの組み合わせも `downloader_config.json` に保存します。
+- **フォント** Pretendard JP Variable（韓国語・日本語・英語の本文）、JetBrains Mono（数値）
+- **アイコン** [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons)（MIT）。SVGをコードに埋め込んでいるため、外部ファイルは不要です。
+- **エラーの記録** 例外が発生した場合は、クラッシュログ（`TVerDownloader_crash.log`）を保存します。
+
+---
+
+<a name="ja-support"></a>
+
+## 🤝 お問い合わせ・サポート
+
+- 不具合の報告や改善のご提案は、[Discord「日本のテレビ番組ラウンジ」](https://discord.gg/yc6Ft9EcF9)にお寄せください。アプリの「情報」画面にある「**Discord**」ボタンからも参加できます。
+- **不具合の報告や機能のご提案**は、[GitHub Issues](https://github.com/deuxdoom/TVerDownloader/issues)でも受け付けています。
+- 「情報」画面でコーヒーカップのアイコンが付いた「**支援する**」ボタンをクリックすると、[開発者にコーヒーを1杯おごる](https://litt.ly/deuxdoom)ページが開きます。
+- ページ上部の[NordVPNのリンク](https://refer-nordvpn.com/RRXwGuSQXTe)から登録すると、開発者の支援にもつながります。
+- [開発者のYouTubeチャンネルに登録する](https://www.youtube.com/@LE_SSERAFIM?sub_confirmation=1)
+- GitHubでStar ⭐️ を付けていただけると大きな励みになります。
+
+---
+
+<a name="ja-license"></a>
+
+## 📜 ライセンスと著作権
+
+**Copyright © 2025–2026 deuxdoom. All rights reserved.**
+
+| 項目 | 内容 |
+| --- | --- |
+| 配布形態 | フリーウェア（個人・非営利目的での利用） |
+| ソースコード | 非公開 |
+
+- **許可されること** GitHubの公式リリースから入手したアプリは、個人で非営利目的に限り無料で利用できます。公式リリースへのリンクは自由に共有できます。
+- **禁止されること** 原作者の事前の許可なく、アプリを修正・改変して配布すること、公式リリース以外のサイト、ブログ、コミュニティに実行ファイルやソースコードを再掲載すること、営利目的で利用することを禁じます。
+- **利用条件の全文** 別途LICENSEファイルは設けず、このセクションに記載した条件を適用します。違反によって生じる法的責任は違反者が負います。
+
+### サードパーティ製コンポーネント
+
+同梱のサードパーティ製コンポーネントには、それぞれのライセンスが適用されます。上記の条件は、各ライセンスが認める権利を制限するものではありません。使用しているコンポーネントは[技術情報](#ja-technology)に記載しています。
+
+### 商標
+
+TVer、YouTube、NVIDIAは、それぞれの所有者の商標です。TVer Downloaderは独自に開発した非公式アプリであり、各社との提携関係はなく、各社の承認も受けていません。
+
+<p align="center">
+  <a href="#japanese">↑ 日本語の目次に戻る</a>
+</p>
