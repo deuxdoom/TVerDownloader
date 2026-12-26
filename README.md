@@ -143,7 +143,7 @@
 | 화질  | 다운로드 화질, 선호 코덱(원본 유지/AVC/HEVC), 하드웨어 가속(CPU/NVIDIA)        |
 | 자막  | 자막 다운로드 여부, 영상 포함/별도 저장, 자막 포맷                          |
 | 고급  | 시리즈 제외 키워드(최대 10개, 초과한 단어는 입력칸에 유지), 영상에 썸네일 포함, SSL 인증서 검증            |
-| 캐시  | 탭을 열 때 썸네일 캐시 용량 확인 및 삭제                                       |
+| 캐시  | 탭을 열 때 썸네일·편성표 캐시 용량 확인 및 삭제                                       |
 
 ---
 
@@ -369,7 +369,7 @@ All six themes support light and dark modes. Choose from Default, Cherry Blossom
 | Quality | Download quality, preferred codec (Keep original, AVC or HEVC) and encoder (CPU or NVIDIA) |
 | Subtitles | Download subtitles, embed them or save them separately, and choose a format |
 | Advanced | Exclude episodes by keyword (up to 10, with any extra keywords left in the field), embed thumbnails and manage SSL certificate verification |
-| Cache | Check thumbnail cache size when you open the tab and clear the cache |
+| Cache | Check the size of cached thumbnails and TV listings and clear them |
 
 ---
 
@@ -584,7 +584,7 @@ TVer, YouTube and NVIDIA are trademarks of their respective owners. TVer Downloa
 | 画質 | ダウンロード画質、優先コーデック（元のまま・AVC・HEVC）、エンコード方式（CPU・NVIDIA） |
 | 字幕 | 字幕ダウンロードの有無、動画への埋め込みまたは別ファイルでの保存、字幕形式 |
 | 詳細 | シリーズの除外キーワード（最大10件、超過分は入力欄に残ります）、サムネイルの埋め込み、SSL証明書の検証 |
-| キャッシュ | タブを開いたときのサムネイルキャッシュの容量確認と削除 |
+| キャッシュ | サムネイルと番組表のキャッシュ容量の確認と削除 |
 
 ---
 
