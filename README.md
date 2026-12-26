@@ -116,7 +116,7 @@
 
 왼쪽 위 버튼으로 사이드바를 접거나 펼칠 수 있습니다. 접은 상태에서도 아이콘을 눌러 다운로드·기록·즐겨찾기·편성표를 오갈 수 있습니다. 모든 테마에서 네 탭의 색이 다릅니다. 기본 테마는 **다운로드에 보라색, 기록에 금색, 즐겨찾기에 산호색, 편성표에 파란색**을 씁니다. 목록에서 선택한 항목과 편성표의 오늘 날짜·방송 시각은 해당 탭의 색으로 강조됩니다. 작은 창에서 메뉴가 목록을 덮으면 메뉴 바깥을 누르거나 `Esc`로 닫으세요.
 
-**즐겨찾는 시리즈**에는 최근에 다운로드한 프로그램부터 사이드바에 들어가는 만큼 표시됩니다. 다운로드 기록이 없는 시리즈는 아래에 등록순으로 표시됩니다. 즐겨찾기 탭에서는 전체 목록을 등록순으로 볼 수 있습니다.
+**즐겨찾는 시리즈**에는 최근에 다운로드한 프로그램부터 사이드바에 들어가는 만큼 표시됩니다. 다운로드 기록이 없는 시리즈는 아래에 등록순으로 표시됩니다. 즐겨찾기 탭에서는 전체 목록을 등록순으로 볼 수 있습니다. 이름이 길어 잘리면 펼쳐 둔 사이드바의 오른쪽 경계선을 끌어 폭을 넓히세요. 경계선을 두 번 누르면 기본 폭으로 돌아갑니다.
 
 **받은 영상**은 다운로드 기록과 현재 저장 폴더, 기록에 남은 이전 폴더를 대조합니다. 기록에 없는 영상은 **폴더에서 찾음**, 파일을 찾지 못한 회차는 **기록만**으로 표시합니다. 파일을 옮겼다면 오른쪽 위의 새로고침으로 폴더를 다시 확인하세요. TVer의 새 회차는 **즐겨찾기** 탭에서 갱신합니다.
 
@@ -342,7 +342,7 @@ If you quit with tasks pending, the app tells you how many tasks will stop. Pres
 
 Use the button in the upper left to collapse or expand the sidebar. Even when it’s collapsed, the icons let you switch between **Download**, **History**, **Favorites** and **TV schedule**. Each tab has a distinct color in every theme. The default theme uses **purple for Download, gold for History, coral for Favorites and blue for TV schedule**. Selected items, today’s date and broadcast times use the color of their tab. In a small window, click outside the menu or press `Esc` to dismiss it if it covers the list.
 
-**Favorite series** fills the available space in the sidebar with your most recently downloaded shows first. Series with no download history follow in the order you added them. The **Favorites** tab lists all series in the order you added them.
+**Favorite series** fills the available space in the sidebar with your most recently downloaded shows first. Series with no download history follow in the order you added them. The **Favorites** tab lists all series in the order you added them. If a long name is cut off, drag the right edge of the expanded sidebar to widen it. Double-click the edge to restore the default width.
 
 **Saved videos** checks your download history against your current download folder and any previous folders listed in your history. **Local file** marks videos found only on disk. **History only** marks episodes whose files the app can’t find. If you move a file, click **Rescan download folders** in the upper right. To check TVer for new episodes, refresh the **Favorites** tab.
 
@@ -557,7 +557,7 @@ TVer, YouTube and NVIDIA are trademarks of their respective owners. TVer Downloa
 
 左上のボタンでサイドバーを折りたたんだり、開いたりできます。折りたたんだ状態でも、アイコンからダウンロード・履歴・お気に入り・番組表を切り替えられます。どのテーマでも4つのタブは色分けされています。標準テーマでは、**ダウンロードは紫、履歴は金色、お気に入りはコーラル、番組表は青**です。一覧で選択した項目や番組表の今日の日付、放送時刻は、それぞれのタブの色で強調されます。小さなウィンドウでメニューが一覧に重なったときは、メニューの外をクリックするか、`Esc` キーで閉じてください。
 
-「**お気に入りシリーズ**」には、最近ダウンロードした番組から順に、サイドバーに収まる件数だけ表示されます。ダウンロード履歴のないシリーズはその下に登録順で並びます。「お気に入り」タブでは登録したシリーズをすべて登録順で確認できます。
+「**お気に入りシリーズ**」には、最近ダウンロードした番組から順に、サイドバーに収まる件数だけ表示されます。ダウンロード履歴のないシリーズはその下に登録順で並びます。「お気に入り」タブでは登録したシリーズをすべて登録順で確認できます。長い名前が途中で切れるときは、開いたサイドバーの右端の境界線をドラッグして幅を広げてください。境界線をダブルクリックすると標準の幅に戻ります。
 
 「**保存した動画**」では、ダウンロード履歴と、現在の保存先および履歴に残っている以前の保存先を照合します。履歴にない動画には「**フォルダー内**」、ファイルが見つからない回には「**履歴のみ**」と表示されます。ファイルを移動した場合は、右上の「**保存先を再確認**」をクリックしてください。TVerの新着エピソードを確認するには、「**お気に入り**」タブで「**すべて更新**」をクリックします。
 
