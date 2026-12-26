@@ -164,7 +164,7 @@
 | `queue.json`                  | 받지 못한 대기열      | 권장           |
 | `lang/`                       | 고쳐 둔 번역 파일     | 만들어 뒀다면 필수   |
 | `historybak/` · `favoritbak/` | 위 두 파일의 자동 백업 (각각 최신 30개) | 불필요          |
-| `bin/`                        | yt-dlp, FFmpeg | 불필요 (자동 재설치) |
+| `bin/`                        | yt-dlp.exe, FFmpeg | 불필요 (자동 재설치) |
 | `thumbnails/`                 | 썸네일 캐시         | 불필요          |
 | `update-workspace/`           | 업데이트 전 버전 백업   | 복구 실패 안내가 있으면 보존   |
 
