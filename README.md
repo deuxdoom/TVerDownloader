@@ -158,7 +158,7 @@
 | `downloader_config.json`      | 모든 설정, 단축키     | **필수**       |
 | `favorites.json`              | 등록한 시리즈        | **필수**       |
 | `ignored_episodes.json`       | 시리즈에서 무시한 회차 | 권장           |
-| `urlhistory.json`             | 다운로드 기록        | 권장           |
+| `urlhistory.json`             | 다운로드 기록과 파일 경로 | 권장           |
 | `queue.json`                  | 받지 못한 대기열      | 권장           |
 | `lang/`                       | 고쳐 둔 번역 파일     | 만들어 뒀다면 필수   |
 | `historybak/` · `favoritbak/` | 위 두 파일의 자동 백업 (각각 최신 30개) | 불필요          |
