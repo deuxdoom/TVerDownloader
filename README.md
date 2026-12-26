@@ -200,7 +200,7 @@
 - **GUI**: PyQt6
 - **다운로드 엔진**: yt-dlp + FFmpeg (자동 최신화 포함)
 - **설정 저장**: JSON 기반(config / history / favorites / queue) — 단축키 조합도 `downloader_config.json`에 함께 보관. 
-- **서체**: Pretendard JP Variable(한국어 · 일본어 · 영어 본문) · JetBrains Mono(수치값)
+- **서체**: SUIT(한국어 · 영어 본문) · Pretendard JP(일본어 본문) · JetBrains Mono(수치값)
 - **아이콘**: [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) (MIT) — SVG를 코드에 임베드해 외부 파일 의존 없음
 - **안정성**: 예외 발생 시 크래시 로그(`TVerDownloader_crash.log`) 저장
 
@@ -419,7 +419,7 @@ Before reformatting your computer or reinstalling Windows, copy the **required a
 - **Interface** PyQt6
 - **Download tools** yt-dlp and FFmpeg, with automatic updates
 - **Storage** JSON files for settings, history, favorites and the queue. Keyboard shortcuts are saved in `downloader_config.json`.
-- **Fonts** Pretendard JP Variable for Korean, Japanese and English text, and JetBrains Mono for numbers
+- **Fonts** SUIT for Korean and English text, Pretendard JP for Japanese text, and JetBrains Mono for numbers
 - **Icons** [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) (MIT), embedded as SVG in the code so no external icon files are needed
 - **Crash reports** The app logs unexpected errors in `TVerDownloader_crash.log`.
 
@@ -634,7 +634,7 @@ PCの初期化やWindowsの再インストールの前に、**下の表で「必
 - **GUI** PyQt6
 - **ダウンロードエンジン** yt-dlp + FFmpeg（最新版への自動更新に対応）
 - **設定の保存** 設定、履歴、お気に入り、キューはJSON形式で保存します。ショートカットのキーの組み合わせも `downloader_config.json` に保存します。
-- **フォント** Pretendard JP Variable（韓国語・日本語・英語の本文）、JetBrains Mono（数値）
+- **フォント** SUIT（韓国語・英語の本文）、Pretendard JP（日本語の本文）、JetBrains Mono（数値）
 - **アイコン** [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons)（MIT）。SVGをコードに埋め込んでいるため、外部ファイルは不要です。
 - **エラーの記録** 例外が発生した場合は、クラッシュログ（`TVerDownloader_crash.log`）を保存します。
 
