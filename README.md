@@ -89,7 +89,7 @@
 
 - **회차 선택** 시리즈 주소를 넣고 방송일과 남은 시청 기간을 보며 원하는 회차만 고릅니다.
 - **즐겨찾기** 상단에 시리즈 주소를 붙여넣거나 끌어 놓고 **Enter**를 누르세요. **모두 갱신**은 대기 중이거나 받고 있는 회차를 건너뜁니다. 전부 받았다면 상단에 완료 안내만 표시합니다.
-- **시리즈별 받은 영상** 사이드바의 **즐겨찾는 시리즈**에서 프로그램을 누르면 오른쪽에 받은 영상이 모입니다. 회차 제목이나 파일명으로 검색하고 더블클릭으로 재생하세요.
+- **시리즈별 받은 영상** 사이드바의 **즐겨찾는 시리즈**에서 프로그램을 누르면 오른쪽에 받은 영상이 썸네일, 재생 시간과 함께 모입니다. 회차 제목이나 파일명으로 검색하고 더블클릭으로 재생하세요.
 - **월간 편성표** 즐겨찾기와 두 회차 이상 받은 프로그램을 달력에서 확인합니다. 프로그램이나 방송국 이름으로 찾고 날짜를 눌러 전체 방송 시간과 출처를 볼 수 있습니다.
 - **다운로드 기록** 상단에서 기록을 검색하고 정렬하거나 삭제할 수 있습니다. 새 주소 입력과 다중 추가는 **다운로드** 탭에서 합니다. 이전에 받은 영상은 기록을 우클릭해 다시 받을 수 있습니다. 긴 제목은 마우스를 올려 확인하세요. 새 기록이 추가돼도 선택과 스크롤 위치를 유지합니다.
 - **다운로드 관리** 여러 영상을 동시에 받고, 상태별로 목록을 걸러 **작업 상세**에서 오류를 확인한 뒤 다시 받을 수 있습니다. 여러 항목을 한꺼번에 취소하거나 삭제할 수 있고, 재시도를 기다리는 작업도 중지할 수 있습니다.
@@ -317,7 +317,7 @@ TVer, YouTube, NVIDIA는 각 소유자의 상표입니다. TVer Downloader는 �
 
 - **Episode selection** Paste a series URL to see when each episode aired and how long it will remain available. Choose the episodes you want.
 - **Favorites** Paste or drop a series URL into the field at the top of **Favorites** and press `Enter`. **Refresh All** skips episodes already queued or downloading. If you’ve downloaded every episode, you’ll just see a notice at the top.
-- **Saved videos by series** Select a show under **Favorite series** in the sidebar to see its videos on the right. Search by episode title or filename and double-click a video to play it.
+- **Saved videos by series** Select a show under **Favorite series** in the sidebar to see its videos on the right, each with a thumbnail and its length. Search by episode title or filename and double-click a video to play it.
 - **Monthly TV schedule** See your favorites and shows with at least two downloaded episodes on a calendar. Search by show or channel and select a day to see all broadcast times and sources.
 - **Download history** Use the controls at the top of **History** to search, sort or delete entries. Go to **Download** to enter a new URL or use **Bulk Add**. To download a video again, right-click its history entry. Hover over a long title to read it in full. New entries leave your selection and scroll position intact.
 - **Download management** Download several videos at once, filter by status and check **Task details** for errors before retrying. You can cancel or remove multiple items at once and stop tasks waiting to retry.
@@ -532,7 +532,7 @@ TVer, YouTube and NVIDIA are trademarks of their respective owners. TVer Downloa
 
 - **エピソードの選択** シリーズのURLを入力すると、放送日や配信終了までの残り時間を確認しながら、保存したい回だけを選べます。
 - **お気に入り** 上部の入力欄にシリーズのURLを貼り付けるか、ドラッグ＆ドロップして、**Enter** キーを押します。「**すべて更新**」では待機中やダウンロード中の回をスキップします。全話をダウンロード済みの場合は、画面上部にお知らせだけが表示されます。
-- **シリーズ別の動画一覧** サイドバーの「**お気に入りシリーズ**」で番組を選ぶと、保存した動画が右側に並びます。各話のタイトルやファイル名で検索でき、ダブルクリックで再生できます。
+- **シリーズ別の動画一覧** サイドバーの「**お気に入りシリーズ**」で番組を選ぶと、保存した動画がサムネイルと再生時間付きで右側に並びます。各話のタイトルやファイル名で検索でき、ダブルクリックで再生できます。
 - **月間番組表** お気に入りに登録した番組と、2話以上ダウンロードした番組の放送予定をカレンダーで確認できます。番組名や放送局名で検索し、日付を選ぶと、その日のすべての放送時刻と出典が表示されます。
 - **ダウンロード履歴** 画面上部で履歴を検索、並べ替え、削除できます。新しいURLの入力や一括追加は「**ダウンロード**」タブで行います。履歴を右クリックすると再ダウンロードできます。長いタイトルはマウスを合わせると全文が表示されます。新しい履歴が加わっても、選択状態とスクロール位置は変わりません。
 - **ダウンロードの管理** 複数の動画を同時にダウンロードできます。状態別に一覧を絞り込み、「**タスクの詳細**」でエラーを確認して再試行できます。複数の項目をまとめて中止または削除できます。再試行を待っているタスクも中止できます。
