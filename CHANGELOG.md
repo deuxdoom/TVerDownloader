@@ -6,10 +6,18 @@ TVer Downloader v3.0.0 이후 버전별 변경 사항을 모아 둔 파일입니
 [유의적 버전](https://semver.org/lang/ko/)을 따릅니다. 최신 버전이 맨 위에 오고, 각 버전은
 `새 기능` · `변경` · `수정`으로 나눠 적습니다. 아직 배포하지 않은 변경은 맨 위에 다음
 버전 번호로 모으고 `[배포 예정]`을 붙여 두었다가, 배포할 때 그 자리에 배포일을 적습니다.
+5.0.0부터는 영어와 일본어도 함께 적습니다.
+
+English and Japanese release notes are available from version 5.0.0 onward.<br>
+バージョン5.0.0以降は、英語と日本語の変更履歴も掲載しています。
 
 ---
 
-## [5.0.0] - [배포 예정]
+## [5.0.0] - 2026-12-27
+
+[한국어](#v500-ko) · [English](#v500-en) · [日本語](#v500-ja)
+
+<a name="v500-ko"></a>
 
 ### 새 기능 (Added)
 
@@ -59,6 +67,116 @@ TVer Downloader v3.0.0 이후 버전별 변경 사항을 모아 둔 파일입니
 - **공유 주소에 포함된 다른 경로 때문에 개별 회차가 시리즈로 처리되던 문제를 고쳤습니다.**
 - **버튼과 입력칸의 테두리 굵기가 고르지 않던 문제를 고쳤습니다.** Windows 화면 배율이 125%나 150%일 때 놓인 자리에 따라 위쪽이나 왼쪽 선만 가늘게 보였습니다. 체크 상자, 카드, 편성표 달력의 바깥선도 함께 고쳤습니다.
 - **선택 상자의 화살표 옆에 검은 선이 보이고 숫자 입력칸의 오른쪽 테두리가 가려지던 문제를 고쳤습니다.**
+
+<a name="v500-en"></a>
+
+### English
+
+#### Added
+
+- **Click a favorite series in the sidebar to see its saved videos on the right.** The sidebar lists your most recently downloaded series first and shows as many as the window height allows. Series you haven't downloaded from follow in the order you added them. You can open the list from any tab, and it combines your download history with the videos in your download folder. Each video has a thumbnail with its length. Videos found only in the folder show a frame from the video itself, and entries whose files are missing have a dimmed thumbnail. Search by episode title or filename, and double-click a video to play it in your default Windows app. To check for new episodes, refresh the Favorites tab.
+- **`TV schedule` in the sidebar shows when your shows air this month.** It matches your favorites and any series with at least two downloaded episodes against the listings of five Tokyo broadcasters. Search by show or channel, or click a date to see everything airing that day along with the sources. Days without published listings are marked separately.
+- **Filter tasks by status.** See how many tasks are Active, Queued, Failed or Done and click the status you want. Canceled appears when you have canceled tasks. Clearing the list affects only the tasks on screen.
+- **Check progress and errors in `Task details`.** Select an item and click `Details` to see its cover, progress, original URL and available actions on the right. In a small window, closing the details takes you back to the list.
+- **Choose a default window size in `Startup & style`.** The app starts at `1280` on a fresh installation. You can pick `960`, `1280` or `1600`, but dragging a window edge automatically selects `Last size`, and the app opens at that size next time. It remembers your normal window size even if you quit while maximized, and shrinks windows that are larger than the screen. Window size, theme and brightness preview as soon as you click them. Click `OK` to save, or cancel or close the window to go back to how it was.
+- **Theme and brightness are now separate settings on the same tab.** Choose Default, Cherry Blossom, Dusk, Matcha, Summer Festival or Tokyo Neon. The colors on the left of each preview match the four tabs from top to bottom. For brightness, choose `Use system setting`, `Light` or `Dark`. With `Use system setting`, the app follows the Windows app mode even while it's running.
+- **Tibinyang, the app's mascot, greets you when a list is empty.** Download, History and Favorites each have a different expression. When a search finds nothing, you'll see a magnifying glass instead.
+- **Drag the edge of the sidebar to resize it.** Widen the expanded sidebar to see longer series names. The app remembers the width, and double-clicking the edge restores the default. In a narrow window, the sidebar stops before it cuts off the main area.
+- **Join our Discord community from the top of the window.** Click `Discord` to the left of the `Always on top` pin to open the invite to the Japanese TV Lounge. You can also join with the `Discord` button in the About window.
+
+#### Changed
+
+- **Existing videos are kept when filenames match.** If you download an episode again or several downloads end up with the same name, new videos are numbered `(2)`, `(3)` and so on. Separate subtitle files and converted videos no longer overwrite existing files either.
+- **Videos interrupted during conversion no longer need to be downloaded again.** Click `Start Queue` the next time you open the app, or retry the canceled item, and it converts the file you already have.
+- **The splash screen stays up for three seconds.** It remains on top for three seconds after the main window appears, without slowing down startup. Minimizing the app to the tray or quitting closes it right away. The background now fades from white in the upper left to sky blue in the lower right, with a copyright notice at the bottom.
+- **Korean and English text now uses the SUIT typeface.** Japanese still uses Pretendard JP. The two are combined into a single font, so Japanese titles don't slow down startup.
+- **The app name is larger in the sidebar.** The icon next to the collapse button is gone, leaving more room for the name. `TVer` keeps the same size and position in every language.
+- **Download, History, Favorites and TV schedule have their own colors in every theme.** The default theme keeps its four colors. In the other themes, Download uses the theme's main color and the other three tabs use matching ones. Selected items, today's date and broadcast times use the color of the current tab. Use the button in the upper left to collapse or expand the sidebar. It collapses by default in narrow windows and opens over the list in very small ones.
+- **Add series from the top of Favorites.** Paste or drop a URL and press `Enter`. If the same URL was filled in automatically on the Download tab, it's cleared when you add the series. Anything you typed yourself stays.
+- **Favorites now shows series covers in a grid.** It fits two to four covers per row depending on the window width, each drawn sharply at the size you see. Checking for new episodes from the More actions menu keeps your covers and selection in place. If a title can't be loaded, you'll see the series URL and the error.
+- **The episode window no longer opens for series you've fully downloaded.** When you enter the URL or refresh Favorites, a short notice appears at the top instead. Episodes already queued or downloading and duplicate URLs no longer count as new.
+- **History has more room for the list.** The URL field, `Bulk Add` and `Download` now appear only on the Download tab. Your scroll position and selection stay put when you come back to History. When several downloads finish in a row, each is saved right away and the list updates once you can see it.
+- **Settings opens quickly even with many thumbnails.** The cache size is calculated only when you open the Cache tab, where you can now check and clear cached thumbnails and TV listings together.
+- **Clearing a long queue is faster.** Canceling or removing several items now saves the queue just once. Overall progress is also calculated faster.
+- **Six downloads fit in the default window.** Stop, retry, play or open the folder from the right side of each item, and find more options under More actions.
+- **The app tells you how many tasks will stop when you quit.** `Cancel` is the default in both the window and the tray, so the app closes only if you choose to quit.
+- **The log now opens below the list.** It starts out hidden, but your existing preference is kept. You can also open the download folder from the bottom of the window.
+
+#### Fixed
+
+This version fixes the following issues.
+
+- **Videos that finished while the duplicate prompt was open were downloaded again when adding several URLs.**
+- **A numeric series ID could prevent the entire history from loading at the next launch.**
+- **Favorites appeared to be added or removed even when they couldn't be saved.** If saving fails, the URL you entered and your existing list now stay as they were.
+- **Tasks started from History or Favorites while the tools were being set up stayed queued.** Refreshing without a download folder now asks you to choose one.
+- **A failed thumbnail embed or a conversion could delete or move other images and subtitles with the same name.**
+- **Stopping a task took several seconds to respond while it was waiting to retry after a connection error.**
+- **Exclude keywords beyond the 10-word limit disappeared when added all at once.** Extra words now stay in the field, and the app lets you know before saving.
+- **The app froze or showed two prompts while the About window was checking for updates.**
+- **Updating the download tools could pick a build meant for another platform.**
+- **Setup was reported as complete even when ffprobe, which reads video details, was missing.**
+- **A leftover FFmpeg temporary folder that couldn't be deleted made the installed tools unusable.**
+- **The previous location notice remained if your country changed while the tools were updating.**
+- **Long titles containing emoji or certain kanji were cut off or not shown in full.**
+- **Some shared episode URLs were treated as a series because of other paths inside them.**
+- **Button and field borders were uneven.** At 125% or 150% display scaling, the top or left edge could look thinner depending on its position. Checkboxes, cards and the outer border of the TV schedule are fixed as well.
+- **Drop-down boxes had a black line next to the arrow, and number fields were missing their right border.**
+
+<a name="v500-ja"></a>
+
+### 日本語
+
+#### 新機能
+
+- **サイドバーのお気に入りシリーズをクリックすると、保存した動画の一覧が右側に開きます。** サイドバーには、最近ダウンロードしたシリーズから順に、ウィンドウの高さに収まる分だけ表示されます。ダウンロード履歴のないシリーズは、その下に登録順で並びます。どのタブからでも、ダウンロード履歴と保存先フォルダにある動画をまとめて確認できます。各動画にはサムネイルと再生時間が表示されます。履歴がなくフォルダだけにある動画は動画内の一場面を表示し、ファイルが見つからない履歴はサムネイルを薄く表示します。各話のタイトルやファイル名で検索でき、ダブルクリックするとWindowsの既定のアプリで再生します。新着エピソードは「お気に入り」タブで更新して確認できます。
+- **サイドバーの「番組表」で、よく見る番組の今月の放送時刻を確認できます。** お気に入りと、2話以上ダウンロードしたシリーズを、東京の地上波5局の番組表と照合します。番組名や放送局名で検索でき、日付をクリックするとその日のすべての放送と出典が開きます。放送時刻が発表されていない日は区別して表示します。
+- **タスクを状態別に絞り込めます。** 進行中・待機・失敗・完了の件数を見ながら、確認したい状態をクリックしてください。キャンセルしたタスクがある場合は「キャンセル済み」も表示されます。一覧の整理は、画面に表示されているタスクだけが対象です。
+- **「タスクの詳細」で進行状況と失敗の原因を確認できます。** 一覧で項目を選んで「詳細」をクリックすると、サムネイル、進行状況、元のURL、実行できる操作が右側に表示されます。小さなウィンドウでは、詳細を閉じると一覧に戻ります。
+- **設定の「起動と外観」で、起動時のウィンドウサイズを選べます。** 初回は `1280` で起動します。`960`・`1280`・`1600` のどれを選んでいても、ウィンドウの端をドラッグしてサイズを変えると「前回のサイズ」に切り替わり、次回はそのサイズで開きます。最大化したまま終了しても通常のウィンドウサイズを記憶し、画面より大きい場合は縮めて開きます。ウィンドウサイズ、テーマ、明るさは、クリックするとすぐにプレビューできます。「OK」で保存し、キャンセルするかウィンドウを閉じると元の表示に戻ります。
+- **同じタブで、テーマと明るさを別々に選べます。** 標準・桜・黄昏・抹茶・夏祭り・東京ネオンからお好みの色を選んでください。プレビューの左側には、4つのタブの色が上からメニューの順に並びます。明るさは「システムに従う」「ライト」「ダーク」から選べます。「システムに従う」を選ぶと、起動中でもWindowsのアプリモードに合わせて切り替わります。
+- **一覧が空のときは、マスコットのティビニャンが案内します。** ダウンロード・履歴・お気に入りで、それぞれ違う表情を見せます。検索結果がないときは虫眼鏡を表示します。
+- **サイドバーの幅をマウスで調整できます。** 開いたサイドバーの右端をドラッグすると、シリーズ名をより長く表示できます。幅は次回の起動時にも引き継がれ、境界線をダブルクリックすると標準の幅に戻ります。ウィンドウが狭いときは、右側の内容が切れない幅までしか広がりません。
+- **画面上部からDiscordコミュニティに参加できます。** 「常に最前面」のピンの左にある「Discord」をクリックすると、日本のテレビ番組ラウンジの招待ページが開きます。「情報」画面の「Discord」ボタンからも参加できます。
+
+#### 変更
+
+- **ファイル名が同じでも、以前の動画を残します。** 同じエピソードを再ダウンロードしたときや、複数の動画を同時にダウンロードして名前が重なったときは、新しい動画に `(2)`、`(3)` のように番号を付けます。別ファイルの字幕や変換した動画も、既存のファイルを上書きしません。
+- **変換中に終了・キャンセルした動画を、ダウンロードし直す必要がなくなりました。** 次回の起動時に「キュー開始」をクリックするか、キャンセルした項目を再試行すると、保存済みのファイルを使って変換から再開します。
+- **起動画面を3秒間表示します。** アプリのウィンドウが開いた後も、3秒間その手前に残ってから消えます。起動にかかる時間は変わりません。その間にトレイへ最小化するか終了すると、一緒に閉じます。背景は左上の白から右下の空色へと変化し、下部に著作権表示が入ります。
+- **韓国語と英語の表示にSUITフォントを採用しました。** 日本語はこれまでと同じPretendard JPです。2つのフォントを1つにまとめたため、日本語のタイトルが混ざっていても起動時間は変わりません。
+- **サイドバーのアプリ名を大きくしました。** 折りたたみボタンの横のアイコンをなくし、その分タイトルを大きく表示します。言語を切り替えても `TVer` の位置とサイズは変わりません。
+- **すべてのテーマで、ダウンロード・履歴・お気に入り・番組表を色分けしました。** 標準テーマの4色はそのままです。ほかのテーマでは、ダウンロードにテーマの代表色を、残りの3つのタブにはそれに合う色を使います。一覧で選択した項目や、番組表の今日の日付と放送時刻も、選択中のタブの色で強調します。サイドバーは左上のボタンで折りたたんだり開いたりできます。ウィンドウが狭いと自動で折りたたまれ、とても小さなウィンドウでは一覧の上に一時的に開きます。
+- **「お気に入り」の上部でシリーズを登録できます。** URLを貼り付けるかドラッグ＆ドロップして、`Enter` キーを押してください。ダウンロード欄に同じURLが自動で入っていた場合は、登録時に消去します。自分で入力した内容は残ります。
+- **お気に入りのシリーズをカバー画像で一覧できます。** ウィンドウの幅に応じて1行に2～4枚を並べ、表示サイズに合わせて鮮明に描画します。「その他の操作」メニューから新着を確認しても、表示中のカバー画像と選択状態は変わりません。タイトルを読み込めない場合は、シリーズのURLとエラーを表示します。
+- **全話ダウンロード済みのシリーズでは、エピソード選択画面を開きません。** シリーズのURLを入力したときやお気に入りを更新したときは、画面上部にお知らせを短く表示します。待機中・ダウンロード中のエピソードや重複したURLは、新着の件数に含めません。
+- **「履歴」タブの一覧が広くなりました。** 上部のURL入力欄と「一括追加」「ダウンロード」ボタンは、「ダウンロード」タブだけに表示します。「履歴」タブを開き直しても、表示位置と選択状態は変わりません。ダウンロードが続けて完了したときも履歴はすぐに保存し、一覧は画面に表示されるときにまとめて更新します。
+- **サムネイルが多くても、設定画面がすぐに開きます。** キャッシュの容量は「キャッシュ」タブを開いたときに計算します。このタブで、サムネイルと番組表のキャッシュをまとめて確認・削除できます。
+- **タスクが多いときのキューの整理が速くなりました。** 選択した項目をまとめてキャンセル・削除しても、キューの保存は1回で済みます。全体の進行状況の計算も速くなりました。
+- **標準のウィンドウで、ダウンロードを6件まで一度に見られます。** 項目の右側から中止・再試行・再生・フォルダを開く操作ができ、「その他の操作」からほかの機能も選べます。
+- **作業中に終了しようとすると、中断されるタスクの件数をお知らせします。** ウィンドウとトレイのどちらから終了しても、既定の選択は「キャンセル」です。終了を選んだときだけアプリを閉じます。
+- **ログは一覧の下に開きます。** 最初は閉じていますが、これまでの表示設定は引き継がれます。ウィンドウの下部から保存先フォルダもすぐに開けます。
+
+#### 修正
+
+- **複数のURLを追加するとき、重複の確認画面を開いている間に完了した動画を再度ダウンロードしていた問題を修正しました。**
+- **シリーズ番号が数値で渡されると、次回の起動時に履歴全体を読み込めなくなることがある問題に対処しました。**
+- **お気に入りを保存できなかったのに、追加や削除ができたように表示していた問題を修正しました。** 失敗した場合は、入力したURLと元の一覧を残します。
+- **ツールの準備中に「履歴」や「お気に入り」から始めたタスクが、待機のまま残る問題を修正しました。** 手動で更新するときに保存先フォルダがなければ、選択画面を開きます。
+- **サムネイルの埋め込みに失敗したときや動画の変換時に、同じ名前の別の画像や字幕まで削除・移動することがあった問題を修正しました。**
+- **通信エラー後の再試行を待っている間に中止を押しても、数秒間反応しなかった問題を修正しました。**
+- **除外キーワードを一度に複数入力すると、10件を超えた単語が消えていた問題を修正しました。** 残りの単語は入力欄に残し、保存前にお知らせします。
+- **「情報」画面で更新を確認している間に、画面が固まったり案内が2つ開いたりしていた問題を修正しました。**
+- **ダウンロードツールの更新時に、別の環境向けの実行ファイルが選ばれることがあった問題を修正しました。**
+- **動画の情報を確認するffprobeがなくても、準備完了と表示していた問題を修正しました。**
+- **FFmpegの更新時に残った一時フォルダを削除できないと、インストール済みのツールまで使えなくなっていた問題を修正しました。**
+- **ツールの更新中に接続先の国が変わっても、以前の地域の案内が残っていた問題を修正しました。**
+- **絵文字や一部の漢字を含む長いタイトルで、行末が切れたり全体が表示されなかったりした問題を修正しました。**
+- **共有URLに含まれる別のパスが原因で、個別のエピソードがシリーズとして扱われていた問題を修正しました。**
+- **ボタンや入力欄の枠線の太さが揃っていなかった問題を修正しました。** Windowsの表示スケールが125%や150%のとき、配置によって上や左の線だけが細く見えていました。チェックボックス、カード、番組表の外枠も合わせて修正しました。
+- **選択ボックスの矢印の横に黒い線が表示され、数値入力欄の右の枠線が隠れていた問題を修正しました。**
+
+[5.0.0 코드 수정 내역 · Code changes · コードの変更](https://github.com/deuxdoom/TVerDownloader/compare/v4.5.6...v5.0.0)
 
 ---
 
